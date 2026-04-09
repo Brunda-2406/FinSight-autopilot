@@ -1,0 +1,22 @@
+{
+  "summary_paragraphs": [
+    "The overall financial health is at moderate risk, with a debt ratio of 0.0 and a savings rate of -3249.5547. This indicates that the individual is overspending and not saving enough.",
+    "The volatility in spending is high, with a standard deviation of 278916.8359. This suggests that the individual's spending habits are unpredictable and may lead to financial instability.",
+    "The forecast for the next month indicates a 47.04% increase in spending, which may lead to further financial strain."
+  ],
+  "recommendations": [
+    {
+      "recommendation": "Reduce Overspending",
+      "estimated_savings": 10000
+    },
+    {
+      "recommendation": "Increase Savings Rate",
+      "estimated_savings": 5000
+    },
+    {
+      "recommendation": "Implement a Budgeting System",
+      "estimated_savings": 8000
+    }
+  ],
+  "model": "llama-3.1-8b-instant"
+}

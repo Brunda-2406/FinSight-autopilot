@@ -1,0 +1,17 @@
+{
+  "next_month": {
+    "Other": 951612.94
+  },
+  "total_predicted": 951612.94,
+  "warnings": [
+    {
+      "category": "Other",
+      "current": 647161.28,
+      "predicted": 951612.94,
+      "pct_increase": 47.04
+    }
+  ],
+  "model_backend": {
+    "Other": "prophet"
+  }
+}

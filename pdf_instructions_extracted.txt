@@ -1,0 +1,444 @@
+FinSight  Autopilot  —  Complete  Project  Prompt  |   DataMineX  DS  Track,  RNSIT 
+FinSight  Autopilot 
+Autonomous  Personal  Finance  Intelligence  Pipeline Complete  Project  Prompt  for  2-Member  Team DataMineX  –  DS  Track   |   RNSIT   |   24  Hours   |   Prize  Pool  ₹1,20,000 
+Project  Overview 
+ FinSight  Autopilot  is  an  end-to-end  agentic  pipeline  that  ingests  a  user's  raw  financial  data  (bank  
+statements,
+ 
+transaction
+ 
+CSVs,
+ 
+or
+ 
+synthetic
+ 
+data)
+ 
+and
+ 
+autonomously
+ 
+delivers
+ 
+a
+ 
+complete
+ 
+financial
+ 
+health
+ 
+report
+ 
+—
+ 
+with
+ 
+zero
+ 
+manual
+ 
+intervention.
+ 
+The
+ 
+system
+ 
+is
+ 
+composed
+ 
+of
+ 
+6
+ 
+intelligent
+ 
+agents,
+ 
+each
+ 
+responsible
+ 
+for
+ 
+a
+ 
+specific
+ 
+task
+ 
+in
+ 
+the
+ 
+analytics
+ 
+lifecycle.
+  This  directly  mirrors  the  hackathon's  theme:  automation,  scalability,  and  intelligent  
+decision-making
+ 
+where
+ 
+systems
+ 
+independently
+ 
+handle
+ 
+data
+ 
+preprocessing,
+ 
+analysis,
+ 
+and
+ 
+modeling
+ 
+tasks.
+  
+Team  Size
+ 
+2  Members 
+Duration
+ 
+24  Hours 
+Domain
+ 
+Finance 
+Prize  Pool
+ 
+₹1,20,000 
+  
+Tech  Stack   Data  Ingestion  pdfplumber,  pandas,  json,  csv Cleaning  &  NLP  spaCy,  pandas,  scikit-learn 
+EDA  &  Visualization  
+matplotlib,  seaborn,  plotly 
+Forecasting  Prophet  (Meta),  statsmodels  (ARIMA) Risk  Scoring  Custom  formula,  scikit-learn 
+Insight  Generation  
+Anthropic  Claude  API  /  OpenAI 
+Pipeline  Orchestration  
+Prefect  (or  custom  agent  loop) 
+Dashboard  Streamlit  +  Plotly  Dash 
+FinSight  Autopilot   |   24-Hour  Hackathon  Build  Plan
+ 
+
+FinSight  Autopilot  —  Complete  Project  Prompt  |   DataMineX  DS  Track,  RNSIT 
+Report  Generation  
+ReportLab  (PDF) 
+Synthetic  Data  Faker  library 
+  
+Pipeline  Architecture  —  6  Agents   The  system  runs  as  a  sequential  agentic  pipeline.  Each  agent  writes  its  output  to  a  file  that  the  
+next
+ 
+agent
+ 
+reads.
+ 
+The
+ 
+orchestrator
+ 
+retries
+ 
+failed
+ 
+agents
+ 
+and
+ 
+logs
+ 
+state
+ 
+after
+ 
+each
+ 
+step.
+  
+Agent  1  —  Ingestion  Agent 
+ Goal:  Accept  messy,  multi-format  transaction  data  and  normalize  it  into  a  unified  schema.   Tasks:  •  Accept  CSV,  JSON,  and  PDF  bank  statement  input  files.  •  Parse  PDF  statements  using  pdfplumber  to  extract  transaction  tables.  •  Normalize  all  column  names  to:  date,  description,  amount,  currency.  •  Standardize  date  formats  to  ISO  8601  (YYYY-MM-DD).  •  Standardize  currency  symbols  and  convert  to  float  amounts.  •  Merge  all  sources  into  a  single  unified  DataFrame.  •  Write  output  to:  outputs/transactions.parquet   Output  contract  (columns  M2  depends  on):  •  date  (datetime),  description  (str),  amount  (float),  currency  (str),  source  (str)   
+Agent  2  —  Cleaning  &  Categorization  Agent 
+ Goal:  Fix  data  quality  issues  and  auto-tag  every  transaction  with  a  spending  category.   Tasks:  •  Handle  missing  values:  fill  description  NaN  with  'Unknown',  drop  rows  with  null  amount.  •  Remove  duplicate  transactions  (same  date  +  amount  +  description).  •  Detect  and  flag  outliers  using  IQR  method  —  do  not  remove,  just  add  is_outlier  column.  •  Normalize  text:  lowercase  descriptions,  strip  special  characters.  
+FinSight  Autopilot   |   24-Hour  Hackathon  Build  Plan
+ 
+
+FinSight  Autopilot  —  Complete  Project  Prompt  |   DataMineX  DS  Track,  RNSIT 
+•  NLP  Category  Tagger:  use  spaCy  or  keyword  regex  rules  to  assign  each  transaction  to  one  
+of:
+ 
+Food,
+ 
+Rent,
+ 
+EMI,
+ 
+Subscriptions,
+ 
+Transport,
+ 
+Shopping,
+ 
+Healthcare,
+ 
+Utilities,
+ 
+Income,
+ 
+Other.
+ •  Write  output  to:  outputs/clean_data.parquet  and  outputs/categories.json   Category  keyword  rules  example:  •  Food:  swiggy,  zomato,  restaurant,  cafe,  groceries  •  EMI:  emi,  loan,  hdfc,  icici,  repayment  •  Subscriptions:  netflix,  spotify,  amazon  prime,  hotstar   
+Agent  3  —  EDA  &  Pattern  Detection  Agent 
+ Goal:  Auto-discover  trends,  patterns,  and  anomalies  in  spending  behavior.   Tasks:  •  Compute  monthly  totals  per  spending  category.  •  Compute  rolling  3-month  average  spending  per  category.  •  Detect  spending  spikes:  months  where  spend  >  1.5x  the  rolling  average.  •  Generate  correlation  heatmap  across  categories.  •  Compute  key  summary  stats:  total  income,  total  expense,  net  savings  per  month.  •  Identify  top  3  spending  categories.  •  Save  all  charts  as  PNG  to:  outputs/charts/  (bar  chart,  trend  line,  heatmap).  •  Write  structured  EDA  summary  to:  outputs/eda_summary.json   EDA  JSON  schema:  •  monthly_totals:  {  category:  {  month:  amount  }  }  •  spikes:  [  {  category,  month,  amount,  avg  }  ]  •  top_categories:  [  {  category,  total  }  ]  •  net_savings_per_month:  {  month:  amount  }   
+Agent  4  —  Risk  Scoring  Agent 
+ Goal:  Compute  a  personal  financial  risk  score  (0–100)  based  on  spending  behavior.   Risk  Score  Formula  (weighted  sum):  •  Debt-to-Income  Ratio  (30  pts):  EMI  +  Loan  payments  /  Total  Income.  Higher  ratio  =  higher  
+risk.
+ •  Savings  Rate  (25  pts):  Net  Savings  /  Total  Income.  Lower  savings  =  higher  risk.  •  Spending  Volatility  (25  pts):  Std  deviation  of  monthly  total  spend.  Higher  volatility  =  higher  
+risk.
+ 
+FinSight  Autopilot   |   24-Hour  Hackathon  Build  Plan
+ 
+
+FinSight  Autopilot  —  Complete  Project  Prompt  |   DataMineX  DS  Track,  RNSIT 
+•  Category  Overspend  (20  pts):  Count  of  categories  where  spend  >  30%  above  rolling  
+average.
+  Tasks:  •  Compute  each  sub-score  from  0–1  and  multiply  by  weights.  •  Final  score  =  sum  of  weighted  sub-scores,  scaled  to  0–100.  •  Classify:  0–30  =  Low  Risk,  31–60  =  Moderate  Risk,  61–100  =  High  Risk.  •  Write  output  to:  outputs/risk_score.json   Risk  JSON  schema:  •  score  (int  0-100),  label  (str),  debt_ratio  (float),  savings_rate  (float),  volatility  (float),  
+overspend_count
+ 
+(int)
+  
+Agent  5  —  Forecasting  Agent 
+ Goal:  Predict  next  month's  spending  per  category  using  time-series  forecasting.   Tasks:  •  Load  monthly  spending  per  category  from  eda_summary.json.  •  For  each  category  with  >=  3  months  of  data,  fit  a  Prophet  model.  •  Predict  next  month's  spend  for  each  category.  •  Compute  total  predicted  spend  for  next  month.  •  Flag  categories  where  predicted  spend  >  current  month's  spend  by  >20%  (overspend  
+warning).
+ •  Fall  back  to  3-month  moving  average  for  categories  with  <  3  months  of  data.  •  Write  output  to:  outputs/forecast.json   Forecast  JSON  schema:  •  next_month:  {  category:  predicted_amount  }  •  total_predicted:  float  •  warnings:  [  {  category,  current,  predicted,  pct_increase  }  ]   
+Agent  6  —  Insight  &  Report  Agent 
+ Goal:  Generate  a  natural  language  financial  health  summary  and  top  3  recommendations.   Tasks:  •  Load  all  outputs:  eda_summary.json,  risk_score.json,  forecast.json.  •  Build  a  structured  prompt  containing  the  JSON  data.  •  Call  Claude  API  (claude-sonnet-4-20250514)  to  generate  a  3-paragraph  NL  summary.  
+FinSight  Autopilot   |   24-Hour  Hackathon  Build  Plan
+ 
+
+FinSight  Autopilot  —  Complete  Project  Prompt  |   DataMineX  DS  Track,  RNSIT 
+•  The  prompt  must  request:  (1)  overall  financial  health  assessment,  (2)  key  observations  from  
+EDA,
+ 
+(3)
+ 
+top
+ 
+3
+ 
+specific,
+ 
+actionable
+ 
+recommendations
+ 
+with
+ 
+estimated
+ 
+savings
+ 
+amounts.
+ •  Parse  the  API  response  and  save  to:  outputs/insights.json  •  Generate  a  downloadable  PDF  report  using  ReportLab  containing  all  charts,  risk  score,  
+forecast
+ 
+table,
+ 
+and
+ 
+NL
+ 
+insights.
+  Claude  API  prompt  template:  •  System:  'You  are  a  personal  finance  advisor.  Analyze  the  following  financial  data  and  
+provide
+ 
+a
+ 
+concise
+ 
+health
+ 
+report.'
+ •  User:  'Here  is  the  data:  {eda_summary}  {risk_score}  {forecast}.  Write  a  3-paragraph  
+summary
+ 
+and
+ 
+3
+ 
+specific
+ 
+recommendations.'
+ 
+   
+FinSight  Autopilot   |   24-Hour  Hackathon  Build  Plan
+ 
+
+FinSight  Autopilot  —  Complete  Project  Prompt  |   DataMineX  DS  Track,  RNSIT 
+24-Hour  Task  Plan   Time  Member  1  —  Pipeline  Engineer Member  2  —  Insights  &  Frontend Hours  0–2  Set  up  repo,  install  all  deps  (pandas,  spaCy,  Prophet,  pdfplumber,  Prefect,  ReportLab).  Generate  500+  row  synthetic  dataset  using  Faker  with  6  months  of  transactions.  Define  and  agree  on  all  output  file  names  and  JSON  schemas  with  M2.  
+Set  up  Streamlit  app  shell  with  sidebar,  upload  widget,  and  placeholder  sections.  Configure  .env  with  Anthropic  API  key,  test  a  sample  API  call.  Agree  on  file  contracts  with  M1.  
+Hours  2–5Agent  1  
+Build  multi-format  parser  for  CSV,  JSON,  PDF  (pdfplumber).  Normalize  columns,  dates,  currency  symbols.  Write  unit  test:  assert  output  has  correct  columns.  Output:  outputs/transactions.parquet  
+Build  file  upload  flow  in  Streamlit  —  user  uploads  file,  app  calls  Agent  1  via  import.  Add  st.spinner  and  agent  status  messages.  Display  raw  transaction  table  once  Agent  1  completes.  
+Hours  5–9Agent  2  +  3  
+Build  NLP  category  tagger  with  spaCy/regex  rules.  Add  outlier  detection  (IQR),  duplicate  removal,  missing  value  handling.  Build  EDA  module:  monthly  totals,  rolling  averages,  spike  detection.  Save  charts  to  outputs/charts/,  write  eda_summary.json.  
+Wire  Agent  2  call  in  Streamlit  pipeline  flow.  Build  spending  breakdown  bar  chart  (Plotly)  and  monthly  trend  line  chart.  Display  category  table  and  charts  in  dashboard.  Add  month-over-month  comparison  toggle.  
+Hours  9–13Agent  4  +  5  
+Implement  risk  score  formula  with  all  4  sub-scores.  Fit  Prophet  per  spending  category,  predict  next  month.  Classify  risk  label  (Low  /  Moderate  /  High).  Write  risk_score.json  and  forecast.json.  
+Load  EDA  charts  from  outputs/charts/  into  dashboard.  Build  risk  gauge  visualization  (0-100  dial  using  Plotly).  Display  forecast  table  with  warning  flags  in  Streamlit.  
+Hours  13–18Agent  6  
+Build  the  Claude  API  prompt  with  all  JSON  data.  Parse  NL  response,  extract  summary  and  recommendations.  Write  insights.json.  Generate  PDF  report  using  ReportLab  with  all  charts  +  NL  text.  
+Consume  risk_score.json  and  forecast.json  from  M1.  Display  NL  insight  card  in  Streamlit  (3  paragraphs  +  3  recommendations).  Add  PDF  download  button  using  the  generated  report.  Display  forecast  chart  with  predicted  vs  current  spend.  
+Hours  18–21Dashboard  polish  
+End-to-end  pipeline  test  with  synthetic  dataset.  Add  error  handling  and  fallback  messages  for  each  agent.  
+Polish  Streamlit  UI:  consistent  colors,  typography,  spacing.  Add  live  progress  bar  per  agent  (st.progress).  
+FinSight  Autopilot   |   24-Hour  Hackathon  Build  Plan
+ 
+
+FinSight  Autopilot  —  Complete  Project  Prompt  |   DataMineX  DS  Track,  RNSIT 
+Ensure  all  agents  chain  correctly  without  manual  steps.  Fix  any  JSON  schema  mismatches  between  agents.  
+Add  summary  metric  cards:  Total  Income,  Total  Expense,  Savings  Rate,  Risk  Score.  Mobile  responsiveness  check.  
+Hours  21–23Integration  
+Full  end-to-end  test  with  3  different  input  files.  Fix  edge  cases:  empty  categories,  <3  months  data,  missing  income.  Code  cleanup,  remove  debug  prints,  add  docstrings  to  agents.  
+Full  end-to-end  UI  test  —  upload  to  insights  in  one  click.  Test  PDF  download  works  correctly.  Record  a  2-minute  screen  capture  as  demo  backup.  
+Hour  23–24Demo  prep  
+Prepare  the  pipeline  architecture  diagram  (1  slide).  Rehearse  explaining  the  risk  scoring  formula  in  30  seconds.  Have  backup  pre-run  output  ready  in  case  of  live  failures.  
+Rehearse  the  3-minute  demo  flow:  upload  →  pipeline  →  insights.  Prepare  2  backup  screenshots  for  each  section.  Final  run-through  together.  
+  
+Team  Sync  Points   When What  M1  delivers What  M2  needs  to  do Hour  2  Final  JSON  schema  for  all  6  output  files  Confirm  schema,  update  Streamlit  to  read  those  exact  keys  Hour  9  clean_data.parquet  +  eda_summary.json  +  charts/  
+Wire  chart  display  and  category  table  in  dashboard  Hour  13  risk_score.json  +  forecast.json  Build  gauge,  forecast  chart,  and  warning  flags  in  UI  Hour  18  insights.json  +  report.pdf  Wire  NL  card  and  PDF  download  button  in  Streamlit  Hour  21  All  agents  passing  end-to-end  Full  UI  test,  confirm  all  sections  render  correctly  
+  
+Datasets   Primary  dataset  (start  here):  •  Kaggle  —  Personal  Finance  Dataset  (bukolafatunde/personal-finance):  Real  transaction  
+records
+ 
+with
+ 
+categories,
+ 
+dates,
+ 
+and
+ 
+amounts.
+ 
+FinSight  Autopilot   |   24-Hour  Hackathon  Build  Plan
+ 
+
+FinSight  Autopilot  —  Complete  Project  Prompt  |   DataMineX  DS  Track,  RNSIT 
+ Supplementary  datasets:  •  UCI  Credit  Card  Dataset  —  for  risk  scoring  agent  (debt,  payment  behavior).  •  PaySim  Synthetic  Transactions  (Kaggle)  —  6M  simulated  transactions  for  anomaly  
+detection.
+ •  World  Bank  Open  Data  —  macro  context  (inflation,  interest  rates)  for  forecasting.   For  demo  purposes  —  generate  synthetic  data:  •  Use  Python  Faker  library  to  generate  500+  transactions  across  6  months.  •  Include  all  10  spending  categories,  random  amounts,  and  a  monthly  income  entry.  •  This  avoids  data  privacy  issues  and  ensures  a  clean  live  demo.  
+  
+Judging  Rubric  —  How  to  Score  Maximum  Marks   Criteria Description Marks Data  Understanding  &  EDA  Depth  of  analysis  and  insight  extraction  20  Pipeline  Design  &  Automation  Completeness  and  automation  of  workflow  25  Technical  Complexity  Feature  engineering,  model  selection,  optimization  
+20  
+Innovation  &  Creativity  Unique  approach  and  intelligent  system  design  15  Practical  Impact  &  Scalability  Real-world  applicability  and  scalability  10  Demo  Clarity  &  Presentation  Clear  explanation  and  demonstration  10  
+ How  FinSight  Autopilot  wins  each  criterion:   •  Pipeline  Design  &  Automation  (25  pts):  6  chained  agents  with  zero  manual  steps.  
+Orchestrator
+ 
+retries
+ 
+on
+ 
+failure.
+ •  Data  Understanding  &  EDA  (20  pts):  Auto-generated  rolling  averages,  spike  detection,  
+correlation
+ 
+heatmap,
+ 
+and
+ 
+monthly
+ 
+breakdowns.
+ •  Technical  Complexity  (20  pts):  spaCy  NLP,  IQR  outlier  detection,  Prophet  time-series  
+forecasting,
+ 
+weighted
+ 
+risk
+ 
+formula.
+ •  Innovation  &  Creativity  (15  pts):  LLM-powered  insight  generation  makes  this  a  robo  financial  
+advisor,
+ 
+not
+ 
+just
+ 
+a
+ 
+dashboard.
+ •  Practical  Impact  (10  pts):  Directly  solves  a  real  problem  for  millions  —  personal  finance  is  
+universally
+ 
+relatable.
+ •  Demo  Clarity  (10  pts):  Streamlit  upload-to-insights  in  one  click.  Live  progress  bar  per  agent.  
+Downloadable
+ 
+PDF
+ 
+report.
+ 
+ 
+FinSight  Autopilot   |   24-Hour  Hackathon  Build  Plan
+ 
+
+FinSight  Autopilot  —  Complete  Project  Prompt  |   DataMineX  DS  Track,  RNSIT 
+ 
+Key  Rules  —  Do's  and  Don'ts   Do's: •  Build  complete  end-to-end  pipeline  —  all  6  agents  must  chain  automatically.  •  Use  real  or  realistic  synthetic  datasets  with  meaningful  variation.  •  Ensure  the  dashboard  shows  dynamic  insights,  not  hardcoded  text.  •  Show  agent-by-agent  progress  in  the  UI  for  demo  clarity.  •  Write  unit  tests  for  each  agent's  output  schema.   Don'ts: •  Don't  build  isolated  models  —  every  component  must  be  part  of  the  pipeline.  •  Don't  hardcode  outputs  or  precompute  results  —  pipeline  must  run  live  on  input.  •  Don't  create  a  simple  dashboard  without  analytical  depth.  •  Don't  rely  on  manual  steps  between  agents.  •  Don't  pick  an  overly  simple  problem  —  this  track  rewards  real-world  complexity.  
+  
+Key  Takeaway 
+ Success  depends  on  three  things:  building  complete  pipelines  (not  isolated  models),  focusing  
+on
+ 
+insights
+ 
+and
+ 
+impact
+ 
+(not
+ 
+just
+ 
+accuracy),
+ 
+and
+ 
+demonstrating
+ 
+automation
+ 
+and
+ 
+scalability.
+ 
+FinSight
+ 
+Autopilot
+ 
+is
+ 
+designed
+ 
+to
+ 
+win
+ 
+on
+ 
+all
+ 
+three.
+  Good  luck!  —  The  demo  is  your  strongest  weapon.  Make  the  pipeline  run  live,  end-to-end,  in  
+front
+ 
+of
+ 
+the
+ 
+judges. 
+ 
+FinSight  Autopilot   |   24-Hour  Hackathon  Build  Plan
+ 

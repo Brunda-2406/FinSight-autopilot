@@ -1,0 +1,194 @@
+{"timestamp": "2026-04-08T19:34:45.965997Z", "agent": "Agent 1 - Ingestion", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T19:34:46.013375Z", "agent": "Agent 1 - Ingestion", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T19:34:46.014470Z", "agent": "Agent 2 - Cleaning & Categorization", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T19:34:46.076185Z", "agent": "Agent 2 - Cleaning & Categorization", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T19:34:46.077086Z", "agent": "Agent 3 - EDA & Pattern Detection", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T19:34:47.141115Z", "agent": "Agent 3 - EDA & Pattern Detection", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T19:34:47.142055Z", "agent": "Agent 4 - Risk Scoring", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T19:34:47.167147Z", "agent": "Agent 4 - Risk Scoring", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T19:34:47.167919Z", "agent": "Agent 5 - Forecasting", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T19:34:47.174108Z", "agent": "Agent 5 - Forecasting", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T19:34:47.174960Z", "agent": "Agent 6 - Insight & Report", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T19:34:47.327158Z", "agent": "Agent 6 - Insight & Report", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T19:36:22.267455Z", "agent": "Agent 1 - Ingestion", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T19:36:22.337688Z", "agent": "Agent 1 - Ingestion", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T19:36:22.338587Z", "agent": "Agent 2 - Cleaning & Categorization", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T19:36:22.406044Z", "agent": "Agent 2 - Cleaning & Categorization", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T19:36:22.407373Z", "agent": "Agent 3 - EDA & Pattern Detection", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T19:36:23.212671Z", "agent": "Agent 3 - EDA & Pattern Detection", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T19:36:23.213908Z", "agent": "Agent 4 - Risk Scoring", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T19:36:23.248866Z", "agent": "Agent 4 - Risk Scoring", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T19:36:23.249938Z", "agent": "Agent 5 - Forecasting", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T19:36:23.257185Z", "agent": "Agent 5 - Forecasting", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T19:36:23.258048Z", "agent": "Agent 6 - Insight & Report", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T19:36:23.454391Z", "agent": "Agent 6 - Insight & Report", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T20:31:38.802725Z", "agent": "Agent 1 - Ingestion", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T20:31:39.241905Z", "agent": "Agent 1 - Ingestion", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T20:31:39.245913Z", "agent": "Agent 2 - Cleaning & Categorization", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T20:31:39.515392Z", "agent": "Agent 2 - Cleaning & Categorization", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T20:31:39.519547Z", "agent": "Agent 3 - EDA & Pattern Detection", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T20:31:40.856507Z", "agent": "Agent 3 - EDA & Pattern Detection", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T20:31:40.860857Z", "agent": "Agent 4 - Risk Scoring", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T20:31:40.933347Z", "agent": "Agent 4 - Risk Scoring", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T20:31:40.937361Z", "agent": "Agent 5 - Forecasting", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T20:31:45.372720Z", "agent": "Agent 5 - Forecasting", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T20:31:45.377158Z", "agent": "Agent 6 - Insight & Report", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T20:31:47.093208Z", "agent": "Agent 6 - Insight & Report", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T20:44:42.256943Z", "agent": "Agent 1 - Ingestion", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T20:44:42.297692Z", "agent": "Agent 1 - Ingestion", "status": "failure", "attempt": 1, "detail": "Missing required columns after normalization: ['description']"}
+{"timestamp": "2026-04-08T20:44:42.302168Z", "agent": "Agent 1 - Ingestion", "status": "running", "attempt": 2, "detail": "Started"}
+{"timestamp": "2026-04-08T20:44:42.312267Z", "agent": "Agent 1 - Ingestion", "status": "failure", "attempt": 2, "detail": "Missing required columns after normalization: ['description']"}
+{"timestamp": "2026-04-08T20:44:42.316855Z", "agent": "Agent 1 - Ingestion", "status": "running", "attempt": 3, "detail": "Started"}
+{"timestamp": "2026-04-08T20:44:42.324512Z", "agent": "Agent 1 - Ingestion", "status": "failure", "attempt": 3, "detail": "Missing required columns after normalization: ['description']"}
+{"timestamp": "2026-04-08T20:49:58.049190Z", "agent": "Agent 1 - Ingestion", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T20:49:58.220424Z", "agent": "Agent 1 - Ingestion", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T20:49:58.223953Z", "agent": "Agent 2 - Cleaning & Categorization", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T20:49:58.326773Z", "agent": "Agent 2 - Cleaning & Categorization", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T20:49:58.330507Z", "agent": "Agent 3 - EDA & Pattern Detection", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T20:49:59.315647Z", "agent": "Agent 3 - EDA & Pattern Detection", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T20:49:59.319627Z", "agent": "Agent 4 - Risk Scoring", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T20:49:59.399723Z", "agent": "Agent 4 - Risk Scoring", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T20:49:59.403414Z", "agent": "Agent 5 - Forecasting", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T20:50:01.906868Z", "agent": "Agent 5 - Forecasting", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T20:50:01.910913Z", "agent": "Agent 6 - Insight & Report", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T20:50:04.503566Z", "agent": "Agent 6 - Insight & Report", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T20:58:34.875466Z", "agent": "Agent 1 - Ingestion", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T20:58:35.062498Z", "agent": "Agent 1 - Ingestion", "status": "failure", "attempt": 1, "detail": "Missing required columns after normalization: ['amount', 'date', 'description']"}
+{"timestamp": "2026-04-08T20:58:35.067856Z", "agent": "Agent 1 - Ingestion", "status": "running", "attempt": 2, "detail": "Started"}
+{"timestamp": "2026-04-08T20:58:35.206495Z", "agent": "Agent 1 - Ingestion", "status": "failure", "attempt": 2, "detail": "Missing required columns after normalization: ['amount', 'date', 'description']"}
+{"timestamp": "2026-04-08T20:58:35.211892Z", "agent": "Agent 1 - Ingestion", "status": "running", "attempt": 3, "detail": "Started"}
+{"timestamp": "2026-04-08T20:58:35.348441Z", "agent": "Agent 1 - Ingestion", "status": "failure", "attempt": 3, "detail": "Missing required columns after normalization: ['amount', 'date', 'description']"}
+{"timestamp": "2026-04-08T21:07:28.865306Z", "agent": "Agent 1 - Ingestion", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:07:28.972641Z", "agent": "Agent 1 - Ingestion", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:07:28.973604Z", "agent": "Agent 2 - Cleaning & Categorization", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:07:29.082060Z", "agent": "Agent 2 - Cleaning & Categorization", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:07:29.082993Z", "agent": "Agent 3 - EDA & Pattern Detection", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:07:29.568774Z", "agent": "Agent 3 - EDA & Pattern Detection", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:07:29.570188Z", "agent": "Agent 4 - Risk Scoring", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:07:29.597335Z", "agent": "Agent 4 - Risk Scoring", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:07:29.598375Z", "agent": "Agent 5 - Forecasting", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:07:30.111107Z", "agent": "Agent 5 - Forecasting", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:07:30.112485Z", "agent": "Agent 6 - Insight & Report", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:07:40.312482Z", "agent": "Agent 6 - Insight & Report", "status": "failure", "attempt": 1, "detail": ""}
+{"timestamp": "2026-04-08T21:07:40.314992Z", "agent": "Agent 6 - Insight & Report", "status": "running", "attempt": 2, "detail": "Started"}
+{"timestamp": "2026-04-08T21:07:42.215615Z", "agent": "Agent 6 - Insight & Report", "status": "success", "attempt": 2, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:09:35.138361Z", "agent": "Agent 1 - Ingestion", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:09:39.567975Z", "agent": "Agent 1 - Ingestion", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:09:39.571606Z", "agent": "Agent 2 - Cleaning & Categorization", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:09:39.956229Z", "agent": "Agent 2 - Cleaning & Categorization", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:09:39.960052Z", "agent": "Agent 3 - EDA & Pattern Detection", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:09:40.896116Z", "agent": "Agent 3 - EDA & Pattern Detection", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:09:40.899856Z", "agent": "Agent 4 - Risk Scoring", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:09:40.975703Z", "agent": "Agent 4 - Risk Scoring", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:09:40.979280Z", "agent": "Agent 5 - Forecasting", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:09:41.577908Z", "agent": "Agent 5 - Forecasting", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:09:41.581358Z", "agent": "Agent 6 - Insight & Report", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:09:44.030365Z", "agent": "Agent 6 - Insight & Report", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:10:36.748400Z", "agent": "Agent 1 - Ingestion", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:10:36.831276Z", "agent": "Agent 1 - Ingestion", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:10:36.835440Z", "agent": "Agent 2 - Cleaning & Categorization", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:10:36.905044Z", "agent": "Agent 2 - Cleaning & Categorization", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:10:36.908412Z", "agent": "Agent 3 - EDA & Pattern Detection", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:10:37.824991Z", "agent": "Agent 3 - EDA & Pattern Detection", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:10:37.828637Z", "agent": "Agent 4 - Risk Scoring", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:10:37.876776Z", "agent": "Agent 4 - Risk Scoring", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:10:37.880365Z", "agent": "Agent 5 - Forecasting", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:10:39.984023Z", "agent": "Agent 5 - Forecasting", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:10:39.987689Z", "agent": "Agent 6 - Insight & Report", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:10:40.915450Z", "agent": "Agent 6 - Insight & Report", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:11:31.898143Z", "agent": "Agent 1 - Ingestion", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:11:31.946976Z", "agent": "Agent 1 - Ingestion", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:11:31.950902Z", "agent": "Agent 2 - Cleaning & Categorization", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:11:31.979377Z", "agent": "Agent 2 - Cleaning & Categorization", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:11:31.982771Z", "agent": "Agent 3 - EDA & Pattern Detection", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:11:32.571783Z", "agent": "Agent 3 - EDA & Pattern Detection", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:11:32.575192Z", "agent": "Agent 4 - Risk Scoring", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:11:32.599520Z", "agent": "Agent 4 - Risk Scoring", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:11:32.603597Z", "agent": "Agent 5 - Forecasting", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:11:32.883031Z", "agent": "Agent 5 - Forecasting", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:11:32.887249Z", "agent": "Agent 6 - Insight & Report", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:11:34.540198Z", "agent": "Agent 6 - Insight & Report", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:11:58.975133Z", "agent": "Agent 1 - Ingestion", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:11:59.025609Z", "agent": "Agent 1 - Ingestion", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:11:59.029187Z", "agent": "Agent 2 - Cleaning & Categorization", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:11:59.084829Z", "agent": "Agent 2 - Cleaning & Categorization", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:11:59.088517Z", "agent": "Agent 3 - EDA & Pattern Detection", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:12:00.101969Z", "agent": "Agent 3 - EDA & Pattern Detection", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:12:00.105665Z", "agent": "Agent 4 - Risk Scoring", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:12:00.145083Z", "agent": "Agent 4 - Risk Scoring", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:12:00.148816Z", "agent": "Agent 5 - Forecasting", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:12:02.518928Z", "agent": "Agent 5 - Forecasting", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:12:02.522245Z", "agent": "Agent 6 - Insight & Report", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:12:03.547033Z", "agent": "Agent 6 - Insight & Report", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:13:20.625768Z", "agent": "Agent 1 - Ingestion", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:13:20.773030Z", "agent": "Agent 1 - Ingestion", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:13:20.776840Z", "agent": "Agent 2 - Cleaning & Categorization", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:13:20.830498Z", "agent": "Agent 2 - Cleaning & Categorization", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:13:20.833837Z", "agent": "Agent 3 - EDA & Pattern Detection", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:13:21.539864Z", "agent": "Agent 3 - EDA & Pattern Detection", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:13:21.543943Z", "agent": "Agent 4 - Risk Scoring", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:13:21.579539Z", "agent": "Agent 4 - Risk Scoring", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:13:21.583041Z", "agent": "Agent 5 - Forecasting", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:13:22.214046Z", "agent": "Agent 5 - Forecasting", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T21:13:22.218229Z", "agent": "Agent 6 - Insight & Report", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T21:13:24.694798Z", "agent": "Agent 6 - Insight & Report", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T23:27:00.602759Z", "agent": "Agent 1 - Ingestion", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T23:27:01.086892Z", "agent": "Agent 1 - Ingestion", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T23:27:01.089657Z", "agent": "Agent 2 - Cleaning & Categorization", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T23:27:01.574566Z", "agent": "Agent 2 - Cleaning & Categorization", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T23:27:01.577408Z", "agent": "Agent 3 - EDA & Pattern Detection", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T23:27:02.332085Z", "agent": "Agent 3 - EDA & Pattern Detection", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T23:27:02.336101Z", "agent": "Agent 4 - Risk Scoring", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T23:27:02.370989Z", "agent": "Agent 4 - Risk Scoring", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T23:27:02.373297Z", "agent": "Agent 5 - Forecasting", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T23:27:04.442943Z", "agent": "Agent 5 - Forecasting", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T23:27:04.445273Z", "agent": "Agent 6 - Insight & Report", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T23:27:06.060185Z", "agent": "Agent 6 - Insight & Report", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T23:28:41.866481Z", "agent": "Agent 1 - Ingestion", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T23:28:41.989199Z", "agent": "Agent 1 - Ingestion", "status": "failure", "attempt": 1, "detail": "Missing required columns after normalization: ['amount', 'date', 'description']"}
+{"timestamp": "2026-04-08T23:28:41.992717Z", "agent": "Agent 1 - Ingestion", "status": "running", "attempt": 2, "detail": "Started"}
+{"timestamp": "2026-04-08T23:28:42.084780Z", "agent": "Agent 1 - Ingestion", "status": "failure", "attempt": 2, "detail": "Missing required columns after normalization: ['amount', 'date', 'description']"}
+{"timestamp": "2026-04-08T23:28:42.088313Z", "agent": "Agent 1 - Ingestion", "status": "running", "attempt": 3, "detail": "Started"}
+{"timestamp": "2026-04-08T23:28:42.178894Z", "agent": "Agent 1 - Ingestion", "status": "failure", "attempt": 3, "detail": "Missing required columns after normalization: ['amount', 'date', 'description']"}
+{"timestamp": "2026-04-08T23:29:26.443311Z", "agent": "Agent 1 - Ingestion", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T23:29:26.566977Z", "agent": "Agent 1 - Ingestion", "status": "failure", "attempt": 1, "detail": "Missing required columns after normalization: ['amount', 'date', 'description']"}
+{"timestamp": "2026-04-08T23:29:26.570596Z", "agent": "Agent 1 - Ingestion", "status": "running", "attempt": 2, "detail": "Started"}
+{"timestamp": "2026-04-08T23:29:26.677904Z", "agent": "Agent 1 - Ingestion", "status": "failure", "attempt": 2, "detail": "Missing required columns after normalization: ['amount', 'date', 'description']"}
+{"timestamp": "2026-04-08T23:29:26.681420Z", "agent": "Agent 1 - Ingestion", "status": "running", "attempt": 3, "detail": "Started"}
+{"timestamp": "2026-04-08T23:29:26.771782Z", "agent": "Agent 1 - Ingestion", "status": "failure", "attempt": 3, "detail": "Missing required columns after normalization: ['amount', 'date', 'description']"}
+{"timestamp": "2026-04-08T23:30:05.440084Z", "agent": "Agent 1 - Ingestion", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T23:30:05.555029Z", "agent": "Agent 1 - Ingestion", "status": "failure", "attempt": 1, "detail": "Missing required columns after normalization: ['amount', 'date', 'description']"}
+{"timestamp": "2026-04-08T23:30:05.559390Z", "agent": "Agent 1 - Ingestion", "status": "running", "attempt": 2, "detail": "Started"}
+{"timestamp": "2026-04-08T23:30:05.666896Z", "agent": "Agent 1 - Ingestion", "status": "failure", "attempt": 2, "detail": "Missing required columns after normalization: ['amount', 'date', 'description']"}
+{"timestamp": "2026-04-08T23:30:05.671258Z", "agent": "Agent 1 - Ingestion", "status": "running", "attempt": 3, "detail": "Started"}
+{"timestamp": "2026-04-08T23:30:05.761843Z", "agent": "Agent 1 - Ingestion", "status": "failure", "attempt": 3, "detail": "Missing required columns after normalization: ['amount', 'date', 'description']"}
+{"timestamp": "2026-04-08T23:32:11.186277Z", "agent": "Agent 1 - Ingestion", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T23:32:11.305141Z", "agent": "Agent 1 - Ingestion", "status": "failure", "attempt": 1, "detail": "Missing required columns after normalization: ['amount', 'date', 'description']"}
+{"timestamp": "2026-04-08T23:32:11.309141Z", "agent": "Agent 1 - Ingestion", "status": "running", "attempt": 2, "detail": "Started"}
+{"timestamp": "2026-04-08T23:32:11.394364Z", "agent": "Agent 1 - Ingestion", "status": "failure", "attempt": 2, "detail": "Missing required columns after normalization: ['amount', 'date', 'description']"}
+{"timestamp": "2026-04-08T23:32:11.398402Z", "agent": "Agent 1 - Ingestion", "status": "running", "attempt": 3, "detail": "Started"}
+{"timestamp": "2026-04-08T23:32:11.481031Z", "agent": "Agent 1 - Ingestion", "status": "failure", "attempt": 3, "detail": "Missing required columns after normalization: ['amount', 'date', 'description']"}
+{"timestamp": "2026-04-08T23:39:29.268744Z", "agent": "Agent 1 - Ingestion", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T23:39:29.349546Z", "agent": "Agent 1 - Ingestion", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T23:39:29.350784Z", "agent": "Agent 2 - Cleaning & Categorization", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T23:39:29.416543Z", "agent": "Agent 2 - Cleaning & Categorization", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T23:39:29.417798Z", "agent": "Agent 3 - EDA & Pattern Detection", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T23:39:30.073932Z", "agent": "Agent 3 - EDA & Pattern Detection", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T23:39:30.075120Z", "agent": "Agent 4 - Risk Scoring", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T23:39:30.112388Z", "agent": "Agent 4 - Risk Scoring", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T23:39:30.113578Z", "agent": "Agent 5 - Forecasting", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T23:39:30.118201Z", "agent": "Agent 5 - Forecasting", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T23:39:30.120319Z", "agent": "Agent 6 - Insight & Report", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T23:39:30.315602Z", "agent": "Agent 6 - Insight & Report", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T23:40:36.456574Z", "agent": "Agent 1 - Ingestion", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T23:40:39.102804Z", "agent": "Agent 1 - Ingestion", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T23:40:39.107956Z", "agent": "Agent 2 - Cleaning & Categorization", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T23:40:39.510949Z", "agent": "Agent 2 - Cleaning & Categorization", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T23:40:39.517973Z", "agent": "Agent 3 - EDA & Pattern Detection", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T23:40:40.582092Z", "agent": "Agent 3 - EDA & Pattern Detection", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T23:40:40.587057Z", "agent": "Agent 4 - Risk Scoring", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T23:40:40.668310Z", "agent": "Agent 4 - Risk Scoring", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T23:40:40.672456Z", "agent": "Agent 5 - Forecasting", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T23:40:42.120093Z", "agent": "Agent 5 - Forecasting", "status": "success", "attempt": 1, "detail": "Completed"}
+{"timestamp": "2026-04-08T23:40:42.125414Z", "agent": "Agent 6 - Insight & Report", "status": "running", "attempt": 1, "detail": "Started"}
+{"timestamp": "2026-04-08T23:40:45.027684Z", "agent": "Agent 6 - Insight & Report", "status": "success", "attempt": 1, "detail": "Completed"}
