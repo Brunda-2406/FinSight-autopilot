@@ -1,9 +1,10 @@
 {
   "credit_score": {
-    "score": 583,
-    "category": "Fair",
+    "score": 682,
+    "category": "Good",
     "reasons": [
-      "Savings rate is low, reducing repayment buffer capacity.",
+      "Debt-to-income ratio is controlled, supporting a stronger score.",
+      "Savings behavior is strong and improves financial resilience.",
       "Spending volatility is elevated and weakens score confidence."
     ]
   },

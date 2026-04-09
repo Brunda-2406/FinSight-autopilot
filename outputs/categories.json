@@ -1,15 +1,15 @@
 {
   "counts": {
-    "Food": 49,
-    "Rent": 27,
-    "EMI": 26,
-    "Subscriptions": 17,
-    "Transport": 44,
-    "Shopping": 38,
-    "Healthcare": 27,
-    "Utilities": 24,
+    "Food": 41,
+    "Rent": 25,
+    "EMI": 17,
+    "Subscriptions": 26,
+    "Transport": 29,
+    "Shopping": 56,
+    "Healthcare": 25,
+    "Utilities": 25,
     "Income": 11,
-    "Other": 38
+    "Other": 40
   },
   "keyword_rules": {
     "Food": [

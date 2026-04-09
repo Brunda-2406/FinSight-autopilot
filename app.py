@@ -131,6 +131,25 @@ def _inject_styles() -> None:
             display: flex;
             flex-direction: column;
             justify-content: space-between;
+            position: relative;
+            overflow: hidden;
+            transition: transform 180ms ease, box-shadow 180ms ease;
+        }
+
+        .kpi-card::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 6px;
+            background: linear-gradient(180deg, #e76f51 0%, #7a1f3a 100%);
+            opacity: 0.95;
+        }
+
+        .kpi-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 16px 28px rgba(20, 37, 59, 0.16);
         }
 
         .kpi-label {
@@ -190,6 +209,11 @@ def _inject_styles() -> None:
             border-radius: 11px;
             padding: 8px 10px;
             background: #fff;
+            transition: transform 160ms ease;
+        }
+
+        .timeline-item:hover {
+            transform: translateX(3px);
         }
 
         .timeline-item.success { border-left: 4px solid #2f855a; }
@@ -214,6 +238,12 @@ def _inject_styles() -> None:
             padding: 8px 10px;
             background: #ffffff;
             margin-bottom: 8px;
+            transition: transform 160ms ease, box-shadow 160ms ease;
+        }
+
+        .action-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 18px rgba(20, 37, 59, 0.12);
         }
 
         .action-number {
@@ -272,10 +302,123 @@ def _inject_styles() -> None:
             padding: 14px;
         }
 
+        .signal-ribbon {
+            border: 2px solid #dca189;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #fff9f5 0%, #ffe8db 100%);
+            box-shadow: 0 10px 18px rgba(20, 37, 59, 0.1);
+            padding: 10px 12px;
+            margin: 0 0 12px 0;
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .signal-chip {
+            border-radius: 999px;
+            padding: 6px 10px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            border: 1px solid #d89d86;
+            background: #fff;
+            color: #5f2a1f;
+        }
+
+        .signal-chip.good {
+            background: #d7f0df;
+            color: #14532d;
+            border-color: #9ed8ae;
+        }
+
+        .signal-chip.warn {
+            background: #ffe3bf;
+            color: #7c2d12;
+            border-color: #e7b58d;
+        }
+
+        .signal-chip.bad {
+            background: #ffd0c9;
+            color: #7f1d1d;
+            border-color: #e7a79a;
+        }
+
+        .insight-grid {
+            display: grid;
+            grid-template-columns: repeat(1, minmax(0, 1fr));
+            gap: 8px;
+            margin-bottom: 8px;
+        }
+
+        .insight-card {
+            border: 2px solid #dfa88f;
+            border-radius: 12px;
+            background: #fffaf6;
+            padding: 10px 12px;
+            box-shadow: 0 8px 14px rgba(20, 37, 59, 0.08);
+        }
+
+        .insight-head {
+            font-size: 0.73rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: #7a1f3a;
+            margin-bottom: 5px;
+        }
+
+        .insight-text {
+            color: #5f2a1f;
+            font-size: 0.93rem;
+            line-height: 1.45;
+        }
+
         .block-note {
             color: var(--muted);
             font-size: 0.86rem;
             margin: 2px 0 10px 0;
+        }
+
+        [data-testid="stTabs"] button {
+            border-radius: 12px !important;
+            border: 1px solid #dba58d !important;
+            background: #fff6ef !important;
+            color: #6a2a21 !important;
+            font-weight: 700 !important;
+            transition: all 160ms ease !important;
+        }
+
+        [data-testid="stTabs"] button:hover {
+            background: #ffe7d7 !important;
+            transform: translateY(-1px);
+        }
+
+        [data-testid="stTabs"] button[aria-selected="true"] {
+            background: linear-gradient(135deg, #e76f51 0%, #7a1f3a 100%) !important;
+            color: #fff !important;
+            border-color: #7a1f3a !important;
+        }
+
+        .stButton > button,
+        .stDownloadButton > button {
+            border: 1px solid #7a1f3a !important;
+            background: linear-gradient(135deg, #f4a261 0%, #e76f51 100%) !important;
+            color: #31140f !important;
+            font-weight: 700 !important;
+            border-radius: 12px !important;
+            box-shadow: 0 8px 14px rgba(122, 31, 58, 0.2) !important;
+        }
+
+        .stButton > button:hover,
+        .stDownloadButton > button:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 12px 20px rgba(122, 31, 58, 0.26) !important;
+        }
+
+        [data-testid="stDataFrame"] {
+            border: 2px solid #d9a18b;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 14px rgba(20, 37, 59, 0.08);
         }
 
         @keyframes riseIn {
@@ -289,6 +432,9 @@ def _inject_styles() -> None:
             }
             .empty-grid {
                 grid-template-columns: repeat(1, minmax(0, 1fr));
+            }
+            .signal-ribbon {
+                padding: 9px;
             }
         }
 
@@ -426,13 +572,71 @@ def _render_action_cards(actions: list[str], cap: int = 4) -> None:
         )
 
 
-def _risk_pill(value: str) -> str:
+def _status_level(value: str) -> str:
     normalized = value.lower().strip()
     if normalized in {"good", "excellent", "low risk", "low"}:
-        return f"<span class='pill ok'>{html.escape(value)}</span>"
+        return "good"
     if normalized in {"moderate", "fair", "medium", "moderate risk"}:
+        return "warn"
+    return "bad"
+
+
+def _render_signal_ribbon(signals: list[tuple[str, str, str]]) -> None:
+    chips: list[str] = []
+    for label, value, level in signals:
+        chips.append(
+            (
+                f"<span class='signal-chip {html.escape(level)}'>"
+                f"{html.escape(label)}: {html.escape(value)}"
+                "</span>"
+            )
+        )
+
+    if not chips:
+        return
+
+    st.markdown(f"<div class='signal-ribbon'>{''.join(chips)}</div>", unsafe_allow_html=True)
+
+
+def _render_summary_cards(paragraphs: list[str]) -> None:
+    if not paragraphs:
+        st.info("No summary paragraphs generated yet.")
+        return
+
+    cards: list[str] = []
+    for idx, paragraph in enumerate(paragraphs[:4], start=1):
+        cards.append(
+            (
+                "<div class='insight-card'>"
+                f"<div class='insight-head'>Signal {idx}</div>"
+                f"<div class='insight-text'>{html.escape(str(paragraph))}</div>"
+                "</div>"
+            )
+        )
+
+    st.markdown(f"<div class='insight-grid'>{''.join(cards)}</div>", unsafe_allow_html=True)
+
+
+def _risk_pill(value: str) -> str:
+    level = _status_level(value)
+    if level == "good":
+        return f"<span class='pill ok'>{html.escape(value)}</span>"
+    if level == "warn":
         return f"<span class='pill warn'>{html.escape(value)}</span>"
     return f"<span class='pill bad'>{html.escape(value)}</span>"
+
+
+def _style_plotly_figure(fig: go.Figure, show_grid: bool = True) -> go.Figure:
+    fig.update_layout(
+        paper_bgcolor="rgba(0,0,0,0)",
+        plot_bgcolor="rgba(255,250,247,0.88)",
+        font=dict(color="#5f2a1f", family="Manrope, sans-serif"),
+        legend=dict(bgcolor="rgba(255,255,255,0.7)", borderwidth=0),
+    )
+    if show_grid:
+        fig.update_xaxes(gridcolor="rgba(122,31,58,0.15)", zeroline=False)
+        fig.update_yaxes(gridcolor="rgba(122,31,58,0.15)", zeroline=False)
+    return fig
 
 
 def _monthly_spend_from_eda(eda_summary: dict) -> pd.DataFrame:
@@ -573,6 +777,17 @@ if outputs:
     ]
     _render_kpi_grid(kpi_items)
 
+    warning_count = len(forecast.get("warnings", []))
+    warning_level = "good" if warning_count == 0 else ("warn" if warning_count < 4 else "bad")
+    _render_signal_ribbon(
+        [
+            ("Risk", str(risk_score.get("label", "Unknown")), _status_level(str(risk_score.get("label", "Unknown")))),
+            ("Credit", str(credit_block.get("category", "Unknown")), _status_level(str(credit_block.get("category", "Unknown")))),
+            ("Investment", str(investment_payload.get("status", "Unknown")), _status_level(str(investment_payload.get("status", "Unknown")))),
+            ("Forecast Warnings", str(warning_count), warning_level),
+        ]
+    )
+
     tab_overview, tab_spending, tab_intelligence, tab_data = st.tabs(
         ["Command Center", "Spending Atlas", "Intelligence Lab", "Data Vault"]
     )
@@ -645,8 +860,7 @@ if outputs:
                 "Executive Briefing",
                 "Narrative interpretation of behavior, risk, and forecast context.",
             )
-            for paragraph in insights.get("summary_paragraphs", []):
-                st.write(paragraph)
+            _render_summary_cards(insights.get("summary_paragraphs", []))
             st.divider()
 
             st.markdown("<p class='panel-title' style='margin-top:10px;'>Priority Actions</p>", unsafe_allow_html=True)
@@ -655,7 +869,6 @@ if outputs:
             top_actions.extend(financial_intelligence.get("recommendations", []) if financial_intelligence else [])
             _render_action_cards(top_actions, cap=5)
 
-            warning_count = len(forecast.get("warnings", []))
             invest_status = str(investment_payload.get("status", "N/A"))
             invest_pill = _risk_pill(invest_status)
             risk_pill = _risk_pill(str(risk_score.get("label", "Unknown")))
@@ -695,7 +908,8 @@ if outputs:
                 color_discrete_sequence=["#e76f51", "#f4a261", "#e9c46a", "#d1495b", "#7a1f3a", "#ff7f51", "#a44a3f"],
             )
             donut_fig.update_traces(textposition="inside", textinfo="percent+label")
-            donut_fig.update_layout(margin=dict(l=10, r=10, t=10, b=10), paper_bgcolor="rgba(0,0,0,0)")
+            donut_fig = _style_plotly_figure(donut_fig, show_grid=False)
+            donut_fig.update_layout(margin=dict(l=10, r=10, t=10, b=10))
             st.plotly_chart(donut_fig, use_container_width=True)
 
         with right_col:
@@ -708,7 +922,8 @@ if outputs:
                 color_discrete_sequence=["#e76f51"],
             )
             area_fig.update_traces(line_width=3)
-            area_fig.update_layout(margin=dict(l=10, r=10, t=10, b=10), paper_bgcolor="rgba(0,0,0,0)")
+            area_fig = _style_plotly_figure(area_fig)
+            area_fig.update_layout(margin=dict(l=10, r=10, t=10, b=10))
             st.plotly_chart(area_fig, use_container_width=True)
 
         _render_section_header(
@@ -724,7 +939,8 @@ if outputs:
             markers=True,
             color_discrete_sequence=["#e76f51"],
         )
-        trend_fig.update_layout(margin=dict(l=10, r=10, t=10, b=0), paper_bgcolor="rgba(0,0,0,0)")
+        trend_fig = _style_plotly_figure(trend_fig)
+        trend_fig.update_layout(margin=dict(l=10, r=10, t=10, b=0))
         st.plotly_chart(trend_fig, use_container_width=True)
 
         if st.toggle("Show month-over-month comparison"):
@@ -760,7 +976,8 @@ if outputs:
             barmode="group",
             color_discrete_sequence=["#e76f51", "#7a1f3a"],
         )
-        forecast_fig.update_layout(margin=dict(l=10, r=10, t=10, b=0), paper_bgcolor="rgba(0,0,0,0)")
+        forecast_fig = _style_plotly_figure(forecast_fig)
+        forecast_fig.update_layout(margin=dict(l=10, r=10, t=10, b=0))
         st.plotly_chart(forecast_fig, use_container_width=True)
 
         if warning_categories:
