@@ -1,0 +1,22 @@
+{
+  "summary_paragraphs": [
+    "Your financial risk score is 54 (Moderate Risk). Debt-to-income ratio is 0.00, and savings rate is -89.21.",
+    "EDA indicates that the largest spending concentration is in Other. This suggests a clear opportunity to control recurring discretionary outflow.",
+    "Forecasted next-month spend is 24150.00. The biggest near-term overspend risk appears in high variance categories."
+  ],
+  "recommendations": [
+    {
+      "recommendation": "Set a category budget cap for Other and enforce a weekly spend tracker.",
+      "estimated_savings": 2898.0
+    },
+    {
+      "recommendation": "Automate a fixed savings transfer immediately after income credit to improve savings rate.",
+      "estimated_savings": 1086.75
+    },
+    {
+      "recommendation": "Review last month vs forecast weekly and cut the highest-variance category by 10%.",
+      "estimated_savings": 845.25
+    }
+  ],
+  "model": "fallback-rule-engine"
+}

@@ -1,0 +1,23 @@
+{
+  "credit_score": {
+    "score": 605,
+    "category": "Fair",
+    "reasons": [
+      "Debt-to-income ratio is controlled, supporting a stronger score.",
+      "Savings rate is low, reducing repayment buffer capacity."
+    ]
+  },
+  "investment_analysis": {
+    "status": "Moderate",
+    "summary": "No explicit investment transactions were detected in the provided data, so quality is assessed conservatively.",
+    "issues": [
+      "Investment details are limited or unavailable in transaction records.",
+      "Returns cannot be validated without tagged investment inflow/outflow records."
+    ]
+  },
+  "recommendations": [
+    "Begin with index fund SIPs and keep a balanced allocation between equity and debt funds.",
+    "Create or maintain an emergency fund covering at least 4-6 months of essential expenses.",
+    "Tag investment transactions separately (type, amount, returns) for sharper future analysis."
+  ]
+}

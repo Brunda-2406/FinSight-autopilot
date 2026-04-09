@@ -1,0 +1,84 @@
+{
+  "counts": {
+    "Food": 70,
+    "Rent": 85,
+    "EMI": 154,
+    "Subscriptions": 21,
+    "Transport": 62,
+    "Shopping": 75,
+    "Healthcare": 78,
+    "Utilities": 55,
+    "Income": 8,
+    "Other": 32
+  },
+  "keyword_rules": {
+    "Food": [
+      "swiggy",
+      "zomato",
+      "restaurant",
+      "cafe",
+      "grocery",
+      "groceries",
+      "dining"
+    ],
+    "Rent": [
+      "rent",
+      "landlord",
+      "lease"
+    ],
+    "EMI": [
+      "emi",
+      "loan",
+      "hdfc",
+      "icici",
+      "repayment"
+    ],
+    "Subscriptions": [
+      "netflix",
+      "spotify",
+      "amazon prime",
+      "hotstar",
+      "subscription"
+    ],
+    "Transport": [
+      "uber",
+      "ola",
+      "fuel",
+      "petrol",
+      "diesel",
+      "metro",
+      "bus",
+      "train"
+    ],
+    "Shopping": [
+      "amazon",
+      "flipkart",
+      "myntra",
+      "shopping",
+      "store"
+    ],
+    "Healthcare": [
+      "pharmacy",
+      "hospital",
+      "clinic",
+      "medicine",
+      "health"
+    ],
+    "Utilities": [
+      "electricity",
+      "water",
+      "gas",
+      "broadband",
+      "wifi",
+      "internet",
+      "utility"
+    ],
+    "Income": [
+      "salary",
+      "income",
+      "bonus",
+      "credited",
+      "interest"
+    ]
+  }
+}

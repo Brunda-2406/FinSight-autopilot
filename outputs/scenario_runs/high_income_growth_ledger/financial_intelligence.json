@@ -1,0 +1,24 @@
+{
+  "credit_score": {
+    "score": 529,
+    "category": "Poor",
+    "reasons": [
+      "Debt-to-income ratio is high, which lowers credit strength.",
+      "Savings rate is low, reducing repayment buffer capacity.",
+      "High financial risk score negatively impacts credit outlook."
+    ]
+  },
+  "investment_analysis": {
+    "status": "Moderate",
+    "summary": "Investment mix is moderate with dominant exposure in FD. Diversification count is 2 and risk alignment to profile is medium.",
+    "issues": [
+      "Investment allocation is low relative to monthly income potential.",
+      "Investment performance tracking can be improved with explicit return tagging."
+    ]
+  },
+  "recommendations": [
+    "Improve diversification across at least two asset classes to stabilize return variability.",
+    "Anchor portfolio with index fund SIPs and reduce speculative exposure.",
+    "Maintain an emergency fund allocation before increasing high-risk investment exposure."
+  ]
+}

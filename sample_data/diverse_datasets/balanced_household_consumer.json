@@ -1,0 +1,4512 @@
+{
+  "records": [
+    {
+      "event_time": "2025-09-01",
+      "item_title": "Internet recharge voluptatum",
+      "settlement_value": "4335.95",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-01",
+      "item_title": "Zomato payment dignissimos",
+      "settlement_value": "1302.28",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-02",
+      "item_title": "Health test deleniti",
+      "settlement_value": "288.91",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-02",
+      "item_title": "Misc expense omnis",
+      "settlement_value": "272.52",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-02",
+      "item_title": "Apartment lease transfer ad",
+      "settlement_value": "23880.11",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-02",
+      "item_title": "Zomato payment inventore",
+      "settlement_value": "321.04",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-03",
+      "item_title": "Income transfer",
+      "settlement_value": "91068.58",
+      "settlement_currency": "INR",
+      "flow_type": "credit"
+    },
+    {
+      "event_time": "2025-09-03",
+      "item_title": "Flipkart order dignissimos",
+      "settlement_value": "601.05",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-03",
+      "item_title": "Flipkart order similique",
+      "settlement_value": "4271.71",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-04",
+      "item_title": "Apartment lease transfer ex",
+      "settlement_value": "19004.01",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-05",
+      "item_title": "Netflix monthly recusandae",
+      "settlement_value": "907.48",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-05",
+      "item_title": "Fuel refill rem",
+      "settlement_value": "1960.65",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-05",
+      "item_title": "Spotify subscription consequuntur",
+      "settlement_value": "731.73",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-05",
+      "item_title": "Prime renewal rerum",
+      "settlement_value": "1301.78",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-05",
+      "item_title": "Retail store purchase quod",
+      "settlement_value": "2049.90",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-06",
+      "item_title": "Flipkart order a",
+      "settlement_value": "3679.75",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-06",
+      "item_title": "ATM fee culpa",
+      "settlement_value": "321.58",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-06",
+      "item_title": "Health test numquam",
+      "settlement_value": "2937.80",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-06",
+      "item_title": "Fuel refill libero",
+      "settlement_value": "629.49",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-07",
+      "item_title": "Health test quisquam",
+      "settlement_value": "1893.91",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-07",
+      "item_title": "Fuel refill nemo",
+      "settlement_value": "1462.72",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-07",
+      "item_title": "Flipkart order nobis",
+      "settlement_value": "3056.43",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-07",
+      "item_title": "Zomato payment consequatur",
+      "settlement_value": "707.13",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-08",
+      "item_title": "Health test corporis",
+      "settlement_value": "2957.45",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-08",
+      "item_title": "Loan repayment quas",
+      "settlement_value": "11979.15",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-09",
+      "item_title": "Fuel refill voluptate",
+      "settlement_value": "1453.34",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-09",
+      "item_title": "Misc expense ipsum",
+      "settlement_value": "1685.73",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-09",
+      "item_title": "Pharmacy bill nulla",
+      "settlement_value": "655.25",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-10",
+      "item_title": "Flipkart order aliquid",
+      "settlement_value": "745.44",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-10",
+      "item_title": "Swiggy order aspernatur",
+      "settlement_value": "754.36",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-10",
+      "item_title": "Metro pass at",
+      "settlement_value": "1149.38",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-10",
+      "item_title": "Water bill dolore",
+      "settlement_value": "2747.00",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-10",
+      "item_title": "Clinic consultation quod",
+      "settlement_value": "2039.63",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-10",
+      "item_title": "Grocery purchase officia",
+      "settlement_value": "1444.17",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-11",
+      "item_title": "Retail store purchase molestiae",
+      "settlement_value": "1473.79",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-12",
+      "item_title": "Retail store purchase dolorum",
+      "settlement_value": "2542.12",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-12",
+      "item_title": "Monthly house rent veritatis",
+      "settlement_value": "15845.86",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-12",
+      "item_title": "Apartment lease transfer voluptate",
+      "settlement_value": "12378.05",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-13",
+      "item_title": "Monthly house rent quo",
+      "settlement_value": "8311.61",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-13",
+      "item_title": "Monthly house rent assumenda",
+      "settlement_value": "15347.19",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-13",
+      "item_title": "Service charge repellat",
+      "settlement_value": "318.74",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-14",
+      "item_title": "Grocery purchase ducimus",
+      "settlement_value": "244.11",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-14",
+      "item_title": "Flipkart order dolorem",
+      "settlement_value": "3602.47",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-14",
+      "item_title": "Fuel refill quia",
+      "settlement_value": "806.68",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-14",
+      "item_title": "Zomato payment accusantium",
+      "settlement_value": "882.14",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-15",
+      "item_title": "Swiggy order minus",
+      "settlement_value": "962.20",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-15",
+      "item_title": "Internet recharge vero",
+      "settlement_value": "3306.19",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-15",
+      "item_title": "Service charge esse",
+      "settlement_value": "1217.29",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-16",
+      "item_title": "HDFC EMI payment ea",
+      "settlement_value": "14851.64",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-16",
+      "item_title": "Restaurant bill illum",
+      "settlement_value": "602.14",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-16",
+      "item_title": "Clinic consultation odio",
+      "settlement_value": "423.26",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-16",
+      "item_title": "Water bill modi",
+      "settlement_value": "2090.88",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-16",
+      "item_title": "Restaurant bill maxime",
+      "settlement_value": "1346.53",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-16",
+      "item_title": "Flipkart order iusto",
+      "settlement_value": "385.35",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-17",
+      "item_title": "Apartment lease transfer placeat",
+      "settlement_value": "11730.67",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-17",
+      "item_title": "Clinic consultation quaerat",
+      "settlement_value": "2354.58",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-18",
+      "item_title": "Monthly house rent molestias",
+      "settlement_value": "14156.75",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-19",
+      "item_title": "Clinic consultation dolores",
+      "settlement_value": "530.59",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-19",
+      "item_title": "Netflix monthly commodi",
+      "settlement_value": "607.91",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-20",
+      "item_title": "Water bill fugiat",
+      "settlement_value": "1551.42",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-20",
+      "item_title": "Metro pass quam",
+      "settlement_value": "1196.57",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-20",
+      "item_title": "Flipkart order perspiciatis",
+      "settlement_value": "1727.09",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-21",
+      "item_title": "Grocery purchase quisquam",
+      "settlement_value": "604.39",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-21",
+      "item_title": "Loan repayment totam",
+      "settlement_value": "8976.97",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-21",
+      "item_title": "Service charge dolore",
+      "settlement_value": "435.65",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-21",
+      "item_title": "Electricity bill architecto",
+      "settlement_value": "2384.39",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-22",
+      "item_title": "Retail store purchase ipsam",
+      "settlement_value": "824.52",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-22",
+      "item_title": "Flipkart order nisi",
+      "settlement_value": "2428.12",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-24",
+      "item_title": "Loan repayment animi",
+      "settlement_value": "6666.60",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-24",
+      "item_title": "Water bill voluptates",
+      "settlement_value": "4257.63",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-24",
+      "item_title": "Health test ad",
+      "settlement_value": "454.07",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-24",
+      "item_title": "Zomato payment magni",
+      "settlement_value": "1226.79",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-25",
+      "item_title": "Zomato payment facilis",
+      "settlement_value": "317.49",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-25",
+      "item_title": "Clinic consultation dicta",
+      "settlement_value": "741.11",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-25",
+      "item_title": "Fuel refill delectus",
+      "settlement_value": "988.14",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-25",
+      "item_title": "Water bill esse",
+      "settlement_value": "2722.87",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-25",
+      "item_title": "Health test excepturi",
+      "settlement_value": "1369.07",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-27",
+      "item_title": "Fuel refill iure",
+      "settlement_value": "99.35",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-27",
+      "item_title": "Health test nihil",
+      "settlement_value": "2785.59",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-09-28",
+      "item_title": "Restaurant bill mollitia",
+      "settlement_value": "641.31",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-01",
+      "item_title": "Amazon shopping velit",
+      "settlement_value": "2391.41",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-01",
+      "item_title": "Zomato payment voluptas",
+      "settlement_value": "885.72",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-01",
+      "item_title": "Monthly house rent sint",
+      "settlement_value": "15463.62",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-01",
+      "item_title": "Spotify subscription aspernatur",
+      "settlement_value": "1992.42",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-02",
+      "item_title": "Spotify subscription facilis",
+      "settlement_value": "919.46",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-02",
+      "item_title": "Electricity bill dolore",
+      "settlement_value": "880.08",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-02",
+      "item_title": "Retail store purchase eveniet",
+      "settlement_value": "4239.95",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-02",
+      "item_title": "ATM fee porro",
+      "settlement_value": "1649.54",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-02",
+      "item_title": "Retail store purchase voluptates",
+      "settlement_value": "2651.88",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-03",
+      "item_title": "Salary credited",
+      "settlement_value": "102660.07",
+      "settlement_currency": "INR",
+      "flow_type": "credit"
+    },
+    {
+      "event_time": "2025-10-03",
+      "item_title": "Loan repayment quae",
+      "settlement_value": "6126.98",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-03",
+      "item_title": "Monthly house rent dignissimos",
+      "settlement_value": "15973.24",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-03",
+      "item_title": "Swiggy order incidunt",
+      "settlement_value": "1245.60",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-03",
+      "item_title": "Flipkart order consectetur",
+      "settlement_value": "780.42",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-04",
+      "item_title": "Fuel refill voluptates",
+      "settlement_value": "275.72",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-04",
+      "item_title": "Internet recharge doloribus",
+      "settlement_value": "1666.07",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-04",
+      "item_title": "Water bill vero",
+      "settlement_value": "4086.75",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-04",
+      "item_title": "Uber ride numquam",
+      "settlement_value": "408.62",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-04",
+      "item_title": "Apartment lease transfer ut",
+      "settlement_value": "17789.48",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-05",
+      "item_title": "Electricity bill eum",
+      "settlement_value": "1731.32",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-05",
+      "item_title": "Loan repayment ipsam",
+      "settlement_value": "6457.35",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-05",
+      "item_title": "Uber ride excepturi",
+      "settlement_value": "1854.13",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-06",
+      "item_title": "Grocery purchase repellat",
+      "settlement_value": "916.58",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-06",
+      "item_title": "Retail store purchase similique",
+      "settlement_value": "4478.93",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-06",
+      "item_title": "Zomato payment beatae",
+      "settlement_value": "700.09",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-06",
+      "item_title": "Clinic consultation cumque",
+      "settlement_value": "2020.10",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-07",
+      "item_title": "Apartment lease transfer est",
+      "settlement_value": "16968.96",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-07",
+      "item_title": "Swiggy order harum",
+      "settlement_value": "562.54",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-07",
+      "item_title": "HDFC EMI payment doloribus",
+      "settlement_value": "7777.83",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-08",
+      "item_title": "Water bill unde",
+      "settlement_value": "2029.87",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-08",
+      "item_title": "Monthly house rent voluptate",
+      "settlement_value": "16494.27",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-08",
+      "item_title": "Apartment lease transfer repudiandae",
+      "settlement_value": "17973.99",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-08",
+      "item_title": "Retail store purchase accusamus",
+      "settlement_value": "337.79",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-09",
+      "item_title": "Health test error",
+      "settlement_value": "3028.42",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-09",
+      "item_title": "Grocery purchase nulla",
+      "settlement_value": "598.55",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-09",
+      "item_title": "Monthly house rent facilis",
+      "settlement_value": "18074.45",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-09",
+      "item_title": "Swiggy order aspernatur",
+      "settlement_value": "584.97",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-09",
+      "item_title": "ATM fee voluptatem",
+      "settlement_value": "1008.56",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-10",
+      "item_title": "Spotify subscription corrupti",
+      "settlement_value": "206.27",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-10",
+      "item_title": "Monthly house rent nesciunt",
+      "settlement_value": "16676.18",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-10",
+      "item_title": "Service charge quia",
+      "settlement_value": "2161.91",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-10",
+      "item_title": "Monthly house rent ipsam",
+      "settlement_value": "16796.97",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-11",
+      "item_title": "Internet recharge hic",
+      "settlement_value": "708.73",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-12",
+      "item_title": "Service charge recusandae",
+      "settlement_value": "1118.06",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-12",
+      "item_title": "Internet recharge laborum",
+      "settlement_value": "2898.95",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-12",
+      "item_title": "Water bill reprehenderit",
+      "settlement_value": "4742.09",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-12",
+      "item_title": "Swiggy order nesciunt",
+      "settlement_value": "324.03",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-12",
+      "item_title": "Swiggy order natus",
+      "settlement_value": "1167.13",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-13",
+      "item_title": "Flipkart order mollitia",
+      "settlement_value": "1955.78",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-14",
+      "item_title": "Apartment lease transfer esse",
+      "settlement_value": "10534.70",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-14",
+      "item_title": "Electricity bill ad",
+      "settlement_value": "3703.79",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-15",
+      "item_title": "Pharmacy bill animi",
+      "settlement_value": "2175.58",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-15",
+      "item_title": "Grocery purchase adipisci",
+      "settlement_value": "1052.66",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-16",
+      "item_title": "Service charge corrupti",
+      "settlement_value": "1801.70",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-17",
+      "item_title": "Water bill iusto",
+      "settlement_value": "2035.37",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-18",
+      "item_title": "Uber ride expedita",
+      "settlement_value": "2016.95",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-18",
+      "item_title": "Uber ride vitae",
+      "settlement_value": "2064.03",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-18",
+      "item_title": "Health test et",
+      "settlement_value": "2355.58",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-19",
+      "item_title": "Flipkart order vero",
+      "settlement_value": "980.30",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-19",
+      "item_title": "Amazon shopping incidunt",
+      "settlement_value": "2684.31",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-19",
+      "item_title": "Monthly house rent optio",
+      "settlement_value": "9088.19",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-20",
+      "item_title": "Clinic consultation ullam",
+      "settlement_value": "2836.50",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-20",
+      "item_title": "Restaurant bill quod",
+      "settlement_value": "927.09",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-21",
+      "item_title": "Restaurant bill delectus",
+      "settlement_value": "1137.47",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-21",
+      "item_title": "ATM fee quibusdam",
+      "settlement_value": "1728.79",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-21",
+      "item_title": "Apartment lease transfer vitae",
+      "settlement_value": "14663.47",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-21",
+      "item_title": "Electricity bill minima",
+      "settlement_value": "4415.54",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-22",
+      "item_title": "Amazon shopping natus",
+      "settlement_value": "2071.39",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-22",
+      "item_title": "Swiggy order quae",
+      "settlement_value": "797.79",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-23",
+      "item_title": "Amazon shopping maiores",
+      "settlement_value": "1215.61",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-23",
+      "item_title": "Misc expense amet",
+      "settlement_value": "347.43",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-24",
+      "item_title": "Amazon shopping placeat",
+      "settlement_value": "3169.27",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-24",
+      "item_title": "Prime renewal tenetur",
+      "settlement_value": "1354.22",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-24",
+      "item_title": "Retail store purchase at",
+      "settlement_value": "4138.26",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-25",
+      "item_title": "Swiggy order dolor",
+      "settlement_value": "1155.76",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-26",
+      "item_title": "Swiggy order totam",
+      "settlement_value": "332.45",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-26",
+      "item_title": "Loan repayment officiis",
+      "settlement_value": "12760.52",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-27",
+      "item_title": "Water bill voluptatum",
+      "settlement_value": "4783.56",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-28",
+      "item_title": "Grocery purchase cupiditate",
+      "settlement_value": "481.40",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-10-28",
+      "item_title": "Apartment lease transfer temporibus",
+      "settlement_value": "8011.46",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-01",
+      "item_title": "Income transfer",
+      "settlement_value": "95570.58",
+      "settlement_currency": "INR",
+      "flow_type": "credit"
+    },
+    {
+      "event_time": "2025-11-01",
+      "item_title": "Internet recharge officiis",
+      "settlement_value": "1199.40",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-01",
+      "item_title": "Restaurant bill mollitia",
+      "settlement_value": "597.97",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-01",
+      "item_title": "Grocery purchase ullam",
+      "settlement_value": "911.26",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-03",
+      "item_title": "Zomato payment voluptatum",
+      "settlement_value": "945.07",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-03",
+      "item_title": "Monthly house rent hic",
+      "settlement_value": "19219.44",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-04",
+      "item_title": "Clinic consultation error",
+      "settlement_value": "3279.11",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-04",
+      "item_title": "Swiggy order temporibus",
+      "settlement_value": "1489.19",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-04",
+      "item_title": "Misc expense omnis",
+      "settlement_value": "241.91",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-04",
+      "item_title": "Loan repayment veritatis",
+      "settlement_value": "4113.19",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-04",
+      "item_title": "Electricity bill in",
+      "settlement_value": "285.97",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-05",
+      "item_title": "Performance bonus",
+      "settlement_value": "22877.76",
+      "settlement_currency": "INR",
+      "flow_type": "credit"
+    },
+    {
+      "event_time": "2025-11-05",
+      "item_title": "Retail store purchase iusto",
+      "settlement_value": "2091.03",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-05",
+      "item_title": "Health test fugiat",
+      "settlement_value": "971.90",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-05",
+      "item_title": "ATM fee vitae",
+      "settlement_value": "239.24",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-05",
+      "item_title": "Zomato payment eos",
+      "settlement_value": "252.30",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-05",
+      "item_title": "Restaurant bill molestias",
+      "settlement_value": "949.23",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-06",
+      "item_title": "Fuel refill ipsa",
+      "settlement_value": "297.96",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-06",
+      "item_title": "Internet recharge dicta",
+      "settlement_value": "2751.11",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-06",
+      "item_title": "Internet recharge eius",
+      "settlement_value": "4407.04",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-07",
+      "item_title": "Retail store purchase ipsa",
+      "settlement_value": "2242.85",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-07",
+      "item_title": "Grocery purchase molestias",
+      "settlement_value": "590.13",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-07",
+      "item_title": "Spotify subscription rem",
+      "settlement_value": "692.00",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-08",
+      "item_title": "Flipkart order omnis",
+      "settlement_value": "1881.59",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-08",
+      "item_title": "Retail store purchase error",
+      "settlement_value": "1426.61",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-08",
+      "item_title": "Internet recharge delectus",
+      "settlement_value": "4802.47",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-09",
+      "item_title": "Fuel refill sequi",
+      "settlement_value": "1622.54",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-09",
+      "item_title": "Loan repayment minima",
+      "settlement_value": "7902.89",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-09",
+      "item_title": "Monthly house rent vero",
+      "settlement_value": "17467.20",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-10",
+      "item_title": "Retail store purchase quisquam",
+      "settlement_value": "659.61",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-11",
+      "item_title": "Apartment lease transfer in",
+      "settlement_value": "23297.29",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-11",
+      "item_title": "Retail store purchase ea",
+      "settlement_value": "4374.42",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-12",
+      "item_title": "Uber ride ullam",
+      "settlement_value": "367.22",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-14",
+      "item_title": "Zomato payment voluptate",
+      "settlement_value": "1413.30",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-14",
+      "item_title": "Flipkart order sit",
+      "settlement_value": "491.73",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-15",
+      "item_title": "Flipkart order nostrum",
+      "settlement_value": "4008.78",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-15",
+      "item_title": "Zomato payment quod",
+      "settlement_value": "490.11",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-15",
+      "item_title": "Grocery purchase inventore",
+      "settlement_value": "1142.49",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-15",
+      "item_title": "Monthly house rent neque",
+      "settlement_value": "18479.41",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-15",
+      "item_title": "Fuel refill mollitia",
+      "settlement_value": "379.91",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-16",
+      "item_title": "Flipkart order omnis",
+      "settlement_value": "4295.34",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-17",
+      "item_title": "Restaurant bill quae",
+      "settlement_value": "485.30",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-17",
+      "item_title": "HDFC EMI payment distinctio",
+      "settlement_value": "3067.48",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-17",
+      "item_title": "Water bill consequatur",
+      "settlement_value": "4136.53",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-18",
+      "item_title": "Uber ride ad",
+      "settlement_value": "133.90",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-18",
+      "item_title": "Swiggy order ullam",
+      "settlement_value": "980.57",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-18",
+      "item_title": "Flipkart order dolores",
+      "settlement_value": "2428.51",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-19",
+      "item_title": "Pharmacy bill occaecati",
+      "settlement_value": "2959.26",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-20",
+      "item_title": "Uber ride quaerat",
+      "settlement_value": "736.49",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-20",
+      "item_title": "Uber ride adipisci",
+      "settlement_value": "836.17",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-20",
+      "item_title": "Monthly house rent labore",
+      "settlement_value": "13169.70",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-21",
+      "item_title": "Fuel refill id",
+      "settlement_value": "1185.22",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-21",
+      "item_title": "Water bill voluptas",
+      "settlement_value": "1918.75",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-21",
+      "item_title": "HDFC EMI payment voluptatem",
+      "settlement_value": "7776.13",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-22",
+      "item_title": "Fuel refill sequi",
+      "settlement_value": "1356.66",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-22",
+      "item_title": "Flipkart order nemo",
+      "settlement_value": "3106.65",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-22",
+      "item_title": "Retail store purchase explicabo",
+      "settlement_value": "1762.84",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-23",
+      "item_title": "Spotify subscription ab",
+      "settlement_value": "1878.42",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-23",
+      "item_title": "Fuel refill voluptatem",
+      "settlement_value": "1151.03",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-23",
+      "item_title": "Flipkart order possimus",
+      "settlement_value": "2869.42",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-23",
+      "item_title": "HDFC EMI payment fugit",
+      "settlement_value": "13098.20",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-23",
+      "item_title": "Loan repayment quae",
+      "settlement_value": "13154.12",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-23",
+      "item_title": "Loan repayment optio",
+      "settlement_value": "7000.41",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-24",
+      "item_title": "Retail store purchase et",
+      "settlement_value": "1611.26",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-24",
+      "item_title": "Netflix monthly quod",
+      "settlement_value": "1044.12",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-25",
+      "item_title": "Uber ride dignissimos",
+      "settlement_value": "552.45",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-25",
+      "item_title": "Fuel refill deleniti",
+      "settlement_value": "408.80",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-25",
+      "item_title": "Loan repayment facere",
+      "settlement_value": "3756.63",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-25",
+      "item_title": "Water bill nulla",
+      "settlement_value": "4696.77",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-25",
+      "item_title": "Grocery purchase ullam",
+      "settlement_value": "1472.97",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-25",
+      "item_title": "Health test iusto",
+      "settlement_value": "2904.83",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-26",
+      "item_title": "Restaurant bill nobis",
+      "settlement_value": "1267.92",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-26",
+      "item_title": "Loan repayment soluta",
+      "settlement_value": "7836.41",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-26",
+      "item_title": "Spotify subscription iure",
+      "settlement_value": "372.48",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-27",
+      "item_title": "Restaurant bill distinctio",
+      "settlement_value": "982.66",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-27",
+      "item_title": "Pharmacy bill in",
+      "settlement_value": "2478.27",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-27",
+      "item_title": "Swiggy order temporibus",
+      "settlement_value": "959.30",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-28",
+      "item_title": "Amazon shopping excepturi",
+      "settlement_value": "1836.27",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-28",
+      "item_title": "Water bill ullam",
+      "settlement_value": "4696.15",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-28",
+      "item_title": "Swiggy order at",
+      "settlement_value": "1214.24",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-11-28",
+      "item_title": "Zomato payment sed",
+      "settlement_value": "624.85",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-01",
+      "item_title": "Uber ride perferendis",
+      "settlement_value": "753.65",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-01",
+      "item_title": "Uber ride facilis",
+      "settlement_value": "1354.54",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-01",
+      "item_title": "Loan repayment nulla",
+      "settlement_value": "11352.29",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-01",
+      "item_title": "Grocery purchase nihil",
+      "settlement_value": "1070.89",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-01",
+      "item_title": "Misc expense doloremque",
+      "settlement_value": "478.20",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-01",
+      "item_title": "Prime renewal optio",
+      "settlement_value": "1542.63",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-01",
+      "item_title": "Grocery purchase mollitia",
+      "settlement_value": "1332.42",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-02",
+      "item_title": "Monthly salary",
+      "settlement_value": "87093.38",
+      "settlement_currency": "INR",
+      "flow_type": "credit"
+    },
+    {
+      "event_time": "2025-12-02",
+      "item_title": "Metro pass cumque",
+      "settlement_value": "1258.37",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-02",
+      "item_title": "Flipkart order rerum",
+      "settlement_value": "2984.58",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-03",
+      "item_title": "Retail store purchase officia",
+      "settlement_value": "4288.17",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-03",
+      "item_title": "Loan repayment explicabo",
+      "settlement_value": "5993.33",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-03",
+      "item_title": "ATM fee blanditiis",
+      "settlement_value": "178.98",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-03",
+      "item_title": "Misc expense quae",
+      "settlement_value": "802.36",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-03",
+      "item_title": "Flipkart order sint",
+      "settlement_value": "2457.98",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-04",
+      "item_title": "Apartment lease transfer tempora",
+      "settlement_value": "11113.98",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-05",
+      "item_title": "Swiggy order assumenda",
+      "settlement_value": "506.60",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-06",
+      "item_title": "Pharmacy bill hic",
+      "settlement_value": "594.70",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-06",
+      "item_title": "Fuel refill similique",
+      "settlement_value": "2024.04",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-06",
+      "item_title": "Monthly house rent dolores",
+      "settlement_value": "10468.81",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-07",
+      "item_title": "Spotify subscription eveniet",
+      "settlement_value": "404.51",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-07",
+      "item_title": "Retail store purchase eaque",
+      "settlement_value": "2738.83",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-07",
+      "item_title": "Electricity bill ullam",
+      "settlement_value": "4799.13",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-08",
+      "item_title": "Retail store purchase unde",
+      "settlement_value": "3057.46",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-08",
+      "item_title": "Swiggy order doloremque",
+      "settlement_value": "533.90",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-08",
+      "item_title": "Prime renewal quo",
+      "settlement_value": "766.35",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-09",
+      "item_title": "Performance bonus",
+      "settlement_value": "9425.63",
+      "settlement_currency": "INR",
+      "flow_type": "credit"
+    },
+    {
+      "event_time": "2025-12-09",
+      "item_title": "Prime renewal a",
+      "settlement_value": "289.39",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-09",
+      "item_title": "ATM fee laboriosam",
+      "settlement_value": "2496.58",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-09",
+      "item_title": "Spotify subscription unde",
+      "settlement_value": "1708.59",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-09",
+      "item_title": "Uber ride rerum",
+      "settlement_value": "1413.03",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-09",
+      "item_title": "Amazon shopping inventore",
+      "settlement_value": "1749.95",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-10",
+      "item_title": "Health test nulla",
+      "settlement_value": "3114.95",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-10",
+      "item_title": "Prime renewal quaerat",
+      "settlement_value": "1530.27",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-10",
+      "item_title": "Restaurant bill voluptate",
+      "settlement_value": "1463.40",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-11",
+      "item_title": "Zomato payment placeat",
+      "settlement_value": "1270.83",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-11",
+      "item_title": "Uber ride velit",
+      "settlement_value": "1735.68",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-11",
+      "item_title": "Uber ride inventore",
+      "settlement_value": "1702.13",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-11",
+      "item_title": "Prime renewal ex",
+      "settlement_value": "1912.42",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-12",
+      "item_title": "Loan repayment voluptate",
+      "settlement_value": "11641.85",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-12",
+      "item_title": "Loan repayment esse",
+      "settlement_value": "14675.29",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-12",
+      "item_title": "Water bill explicabo",
+      "settlement_value": "3564.01",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-12",
+      "item_title": "Spotify subscription facere",
+      "settlement_value": "411.63",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-14",
+      "item_title": "Retail store purchase deserunt",
+      "settlement_value": "3072.32",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-14",
+      "item_title": "Flipkart order consequatur",
+      "settlement_value": "4227.29",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-14",
+      "item_title": "Clinic consultation quisquam",
+      "settlement_value": "2262.82",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-15",
+      "item_title": "Loan repayment rerum",
+      "settlement_value": "4719.29",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-15",
+      "item_title": "Fuel refill repellendus",
+      "settlement_value": "269.13",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-16",
+      "item_title": "Apartment lease transfer quia",
+      "settlement_value": "14916.61",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-16",
+      "item_title": "Swiggy order expedita",
+      "settlement_value": "1295.32",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-16",
+      "item_title": "Monthly house rent dolores",
+      "settlement_value": "19906.32",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-16",
+      "item_title": "Water bill amet",
+      "settlement_value": "2624.32",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-17",
+      "item_title": "Restaurant bill atque",
+      "settlement_value": "1064.49",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-17",
+      "item_title": "Monthly house rent totam",
+      "settlement_value": "22380.04",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-18",
+      "item_title": "Flipkart order molestiae",
+      "settlement_value": "4111.24",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-19",
+      "item_title": "Zomato payment minima",
+      "settlement_value": "298.48",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-19",
+      "item_title": "ATM fee suscipit",
+      "settlement_value": "2174.18",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-20",
+      "item_title": "Netflix monthly cumque",
+      "settlement_value": "1055.64",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-20",
+      "item_title": "Grocery purchase distinctio",
+      "settlement_value": "640.48",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-20",
+      "item_title": "Service charge labore",
+      "settlement_value": "127.70",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-20",
+      "item_title": "Uber ride nam",
+      "settlement_value": "881.87",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-21",
+      "item_title": "Amazon shopping enim",
+      "settlement_value": "1550.28",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-21",
+      "item_title": "Loan repayment laborum",
+      "settlement_value": "14008.59",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-21",
+      "item_title": "Restaurant bill illo",
+      "settlement_value": "1112.46",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-21",
+      "item_title": "Swiggy order laudantium",
+      "settlement_value": "324.59",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-22",
+      "item_title": "Prime renewal commodi",
+      "settlement_value": "1149.62",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-22",
+      "item_title": "ATM fee recusandae",
+      "settlement_value": "701.64",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-22",
+      "item_title": "Flipkart order possimus",
+      "settlement_value": "2531.83",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-23",
+      "item_title": "Amazon shopping repellendus",
+      "settlement_value": "4499.93",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-23",
+      "item_title": "Amazon shopping quis",
+      "settlement_value": "4181.38",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-23",
+      "item_title": "Prime renewal ducimus",
+      "settlement_value": "1943.50",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-23",
+      "item_title": "Water bill odio",
+      "settlement_value": "3912.39",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-24",
+      "item_title": "Restaurant bill ullam",
+      "settlement_value": "560.23",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-24",
+      "item_title": "Restaurant bill corrupti",
+      "settlement_value": "1319.01",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-24",
+      "item_title": "Netflix monthly officiis",
+      "settlement_value": "1899.36",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-24",
+      "item_title": "Service charge esse",
+      "settlement_value": "1794.81",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-25",
+      "item_title": "Electricity bill atque",
+      "settlement_value": "3923.68",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-25",
+      "item_title": "Amazon shopping odit",
+      "settlement_value": "301.51",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-26",
+      "item_title": "Apartment lease transfer tempore",
+      "settlement_value": "14527.39",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-28",
+      "item_title": "Monthly house rent inventore",
+      "settlement_value": "19745.63",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2025-12-28",
+      "item_title": "Flipkart order sit",
+      "settlement_value": "1147.67",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-03",
+      "item_title": "Salary credited",
+      "settlement_value": "79014.30",
+      "settlement_currency": "INR",
+      "flow_type": "credit"
+    },
+    {
+      "event_time": "2026-01-03",
+      "item_title": "Prime renewal fugit",
+      "settlement_value": "1878.98",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-03",
+      "item_title": "Netflix monthly quis",
+      "settlement_value": "691.00",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-04",
+      "item_title": "Internet recharge commodi",
+      "settlement_value": "1401.35",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-04",
+      "item_title": "Prime renewal cupiditate",
+      "settlement_value": "717.02",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-04",
+      "item_title": "Apartment lease transfer alias",
+      "settlement_value": "14189.27",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-04",
+      "item_title": "Prime renewal exercitationem",
+      "settlement_value": "586.91",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-04",
+      "item_title": "Fuel refill fugit",
+      "settlement_value": "531.59",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-05",
+      "item_title": "Fuel refill laboriosam",
+      "settlement_value": "1427.37",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-05",
+      "item_title": "Loan repayment vero",
+      "settlement_value": "3606.72",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-05",
+      "item_title": "HDFC EMI payment quis",
+      "settlement_value": "5422.48",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-06",
+      "item_title": "Health test voluptates",
+      "settlement_value": "2698.14",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-06",
+      "item_title": "Apartment lease transfer vero",
+      "settlement_value": "18851.98",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-06",
+      "item_title": "Prime renewal quo",
+      "settlement_value": "1314.43",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-07",
+      "item_title": "Electricity bill ipsum",
+      "settlement_value": "3473.18",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-07",
+      "item_title": "Apartment lease transfer incidunt",
+      "settlement_value": "18539.27",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-08",
+      "item_title": "Swiggy order soluta",
+      "settlement_value": "677.93",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-08",
+      "item_title": "Water bill mollitia",
+      "settlement_value": "1796.01",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-09",
+      "item_title": "Water bill optio",
+      "settlement_value": "4854.74",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-09",
+      "item_title": "Restaurant bill libero",
+      "settlement_value": "1433.52",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-09",
+      "item_title": "Spotify subscription aperiam",
+      "settlement_value": "1233.17",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-09",
+      "item_title": "Monthly house rent ut",
+      "settlement_value": "8305.73",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-09",
+      "item_title": "ATM fee ex",
+      "settlement_value": "2324.29",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-09",
+      "item_title": "Fuel refill exercitationem",
+      "settlement_value": "710.97",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-10",
+      "item_title": "Loan repayment reiciendis",
+      "settlement_value": "9868.25",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-11",
+      "item_title": "Restaurant bill vero",
+      "settlement_value": "906.87",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-12",
+      "item_title": "Service charge quod",
+      "settlement_value": "1832.78",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-12",
+      "item_title": "Amazon shopping ducimus",
+      "settlement_value": "2055.39",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-12",
+      "item_title": "Amazon shopping vel",
+      "settlement_value": "1482.82",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-12",
+      "item_title": "Metro pass quae",
+      "settlement_value": "1456.29",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-13",
+      "item_title": "Monthly house rent eius",
+      "settlement_value": "22638.23",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-13",
+      "item_title": "Amazon shopping placeat",
+      "settlement_value": "1285.60",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-13",
+      "item_title": "Retail store purchase nihil",
+      "settlement_value": "2305.42",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-13",
+      "item_title": "Swiggy order ut",
+      "settlement_value": "899.27",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-15",
+      "item_title": "Prime renewal asperiores",
+      "settlement_value": "251.60",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-15",
+      "item_title": "Uber ride laboriosam",
+      "settlement_value": "1589.60",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-15",
+      "item_title": "HDFC EMI payment tenetur",
+      "settlement_value": "8564.44",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-15",
+      "item_title": "Grocery purchase earum",
+      "settlement_value": "1139.70",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-16",
+      "item_title": "Service charge quibusdam",
+      "settlement_value": "456.79",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-16",
+      "item_title": "Fuel refill ipsa",
+      "settlement_value": "1955.60",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-16",
+      "item_title": "Spotify subscription non",
+      "settlement_value": "1877.14",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-17",
+      "item_title": "Loan repayment fugiat",
+      "settlement_value": "9631.56",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-17",
+      "item_title": "Grocery purchase praesentium",
+      "settlement_value": "587.74",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-17",
+      "item_title": "Clinic consultation eveniet",
+      "settlement_value": "2366.57",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-17",
+      "item_title": "Clinic consultation fugiat",
+      "settlement_value": "1817.37",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-17",
+      "item_title": "Loan repayment aliquam",
+      "settlement_value": "9318.27",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-18",
+      "item_title": "Loan repayment voluptatibus",
+      "settlement_value": "9031.48",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-18",
+      "item_title": "Swiggy order delectus",
+      "settlement_value": "577.41",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-18",
+      "item_title": "Fuel refill asperiores",
+      "settlement_value": "737.52",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-18",
+      "item_title": "Apartment lease transfer libero",
+      "settlement_value": "18084.02",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-18",
+      "item_title": "Prime renewal voluptate",
+      "settlement_value": "710.12",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-18",
+      "item_title": "ATM fee vero",
+      "settlement_value": "1674.90",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-18",
+      "item_title": "Netflix monthly provident",
+      "settlement_value": "903.35",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-19",
+      "item_title": "HDFC EMI payment optio",
+      "settlement_value": "8983.71",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-20",
+      "item_title": "Pharmacy bill nemo",
+      "settlement_value": "3096.27",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-20",
+      "item_title": "Amazon shopping sed",
+      "settlement_value": "3872.61",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-21",
+      "item_title": "Internet recharge fuga",
+      "settlement_value": "2097.19",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-21",
+      "item_title": "Amazon shopping eaque",
+      "settlement_value": "2437.86",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-22",
+      "item_title": "ATM fee exercitationem",
+      "settlement_value": "422.42",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-22",
+      "item_title": "Zomato payment reprehenderit",
+      "settlement_value": "470.57",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-23",
+      "item_title": "Clinic consultation nostrum",
+      "settlement_value": "1176.42",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-23",
+      "item_title": "Metro pass consequuntur",
+      "settlement_value": "1192.64",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-23",
+      "item_title": "Retail store purchase quis",
+      "settlement_value": "3027.76",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-23",
+      "item_title": "Amazon shopping reiciendis",
+      "settlement_value": "507.28",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-24",
+      "item_title": "Zomato payment consequuntur",
+      "settlement_value": "1141.39",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-24",
+      "item_title": "Swiggy order reiciendis",
+      "settlement_value": "808.58",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-24",
+      "item_title": "Netflix monthly eveniet",
+      "settlement_value": "1880.55",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-24",
+      "item_title": "Monthly house rent harum",
+      "settlement_value": "23839.55",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-24",
+      "item_title": "Uber ride necessitatibus",
+      "settlement_value": "1755.80",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-24",
+      "item_title": "Amazon shopping corporis",
+      "settlement_value": "862.04",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-25",
+      "item_title": "Flipkart order itaque",
+      "settlement_value": "953.40",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-25",
+      "item_title": "Internet recharge eum",
+      "settlement_value": "2776.23",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-25",
+      "item_title": "Fuel refill dolorum",
+      "settlement_value": "742.98",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-26",
+      "item_title": "Loan repayment explicabo",
+      "settlement_value": "4789.25",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-27",
+      "item_title": "Monthly house rent pariatur",
+      "settlement_value": "9302.75",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-27",
+      "item_title": "Water bill eos",
+      "settlement_value": "2549.53",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-27",
+      "item_title": "Internet recharge quidem",
+      "settlement_value": "3808.27",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-28",
+      "item_title": "Zomato payment quam",
+      "settlement_value": "918.85",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-28",
+      "item_title": "Internet recharge nemo",
+      "settlement_value": "4751.24",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-01-28",
+      "item_title": "Pharmacy bill adipisci",
+      "settlement_value": "1516.64",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-01",
+      "item_title": "HDFC EMI payment atque",
+      "settlement_value": "12442.29",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-02",
+      "item_title": "Metro pass ipsa",
+      "settlement_value": "240.17",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-02",
+      "item_title": "Retail store purchase ex",
+      "settlement_value": "2697.84",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-02",
+      "item_title": "Grocery purchase officiis",
+      "settlement_value": "1054.35",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-03",
+      "item_title": "Income transfer",
+      "settlement_value": "95491.29",
+      "settlement_currency": "INR",
+      "flow_type": "credit"
+    },
+    {
+      "event_time": "2026-02-03",
+      "item_title": "Metro pass consectetur",
+      "settlement_value": "1906.85",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-03",
+      "item_title": "Metro pass itaque",
+      "settlement_value": "1559.85",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-03",
+      "item_title": "Zomato payment porro",
+      "settlement_value": "424.98",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-04",
+      "item_title": "Incentive payout",
+      "settlement_value": "9229.72",
+      "settlement_currency": "INR",
+      "flow_type": "credit"
+    },
+    {
+      "event_time": "2026-02-04",
+      "item_title": "Metro pass tempora",
+      "settlement_value": "316.55",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-04",
+      "item_title": "Retail store purchase corrupti",
+      "settlement_value": "385.10",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-04",
+      "item_title": "Grocery purchase accusantium",
+      "settlement_value": "1181.53",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-04",
+      "item_title": "Clinic consultation nostrum",
+      "settlement_value": "1715.56",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-04",
+      "item_title": "Service charge explicabo",
+      "settlement_value": "2474.86",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-05",
+      "item_title": "Metro pass eaque",
+      "settlement_value": "602.38",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-05",
+      "item_title": "Monthly house rent dolor",
+      "settlement_value": "10308.36",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-06",
+      "item_title": "Amazon shopping provident",
+      "settlement_value": "2331.84",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-06",
+      "item_title": "Health test veniam",
+      "settlement_value": "2609.71",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-06",
+      "item_title": "Fuel refill exercitationem",
+      "settlement_value": "252.18",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-06",
+      "item_title": "Zomato payment repellendus",
+      "settlement_value": "706.69",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-07",
+      "item_title": "Misc expense dolores",
+      "settlement_value": "756.17",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-07",
+      "item_title": "Metro pass beatae",
+      "settlement_value": "420.91",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-07",
+      "item_title": "Swiggy order ut",
+      "settlement_value": "1127.50",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-08",
+      "item_title": "Apartment lease transfer tempora",
+      "settlement_value": "8226.21",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-08",
+      "item_title": "Electricity bill illum",
+      "settlement_value": "4028.56",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-08",
+      "item_title": "Loan repayment distinctio",
+      "settlement_value": "12957.64",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-08",
+      "item_title": "Grocery purchase cum",
+      "settlement_value": "157.42",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-09",
+      "item_title": "Fuel refill eius",
+      "settlement_value": "1877.30",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-09",
+      "item_title": "Netflix monthly rerum",
+      "settlement_value": "1084.61",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-09",
+      "item_title": "Loan repayment nam",
+      "settlement_value": "9632.91",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-09",
+      "item_title": "Fuel refill molestiae",
+      "settlement_value": "99.27",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-09",
+      "item_title": "Netflix monthly iste",
+      "settlement_value": "1789.21",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-09",
+      "item_title": "Misc expense dignissimos",
+      "settlement_value": "1315.30",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-09",
+      "item_title": "Swiggy order quas",
+      "settlement_value": "301.30",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-10",
+      "item_title": "Restaurant bill animi",
+      "settlement_value": "1332.58",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-10",
+      "item_title": "Flipkart order neque",
+      "settlement_value": "671.00",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-10",
+      "item_title": "Loan repayment amet",
+      "settlement_value": "5546.13",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-12",
+      "item_title": "Fuel refill sunt",
+      "settlement_value": "736.18",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-12",
+      "item_title": "Flipkart order id",
+      "settlement_value": "1205.34",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-13",
+      "item_title": "Monthly house rent quisquam",
+      "settlement_value": "24588.58",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-15",
+      "item_title": "Health test odit",
+      "settlement_value": "625.95",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-15",
+      "item_title": "Monthly house rent vitae",
+      "settlement_value": "13391.48",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-15",
+      "item_title": "Metro pass illo",
+      "settlement_value": "209.79",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-15",
+      "item_title": "Monthly house rent hic",
+      "settlement_value": "13097.38",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-15",
+      "item_title": "Netflix monthly laudantium",
+      "settlement_value": "1313.11",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-16",
+      "item_title": "ATM fee dolore",
+      "settlement_value": "2215.27",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-17",
+      "item_title": "Service charge cupiditate",
+      "settlement_value": "1100.52",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-17",
+      "item_title": "Metro pass hic",
+      "settlement_value": "329.45",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-18",
+      "item_title": "Electricity bill omnis",
+      "settlement_value": "378.10",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-18",
+      "item_title": "ATM fee ullam",
+      "settlement_value": "2378.86",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-19",
+      "item_title": "Apartment lease transfer in",
+      "settlement_value": "14561.34",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-19",
+      "item_title": "Restaurant bill culpa",
+      "settlement_value": "1071.44",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-19",
+      "item_title": "Pharmacy bill vel",
+      "settlement_value": "2546.24",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-20",
+      "item_title": "Netflix monthly consequatur",
+      "settlement_value": "1728.86",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-21",
+      "item_title": "Grocery purchase inventore",
+      "settlement_value": "984.30",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-22",
+      "item_title": "Retail store purchase sit",
+      "settlement_value": "3570.85",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-22",
+      "item_title": "Zomato payment assumenda",
+      "settlement_value": "1402.99",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-22",
+      "item_title": "Zomato payment in",
+      "settlement_value": "215.97",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-22",
+      "item_title": "Restaurant bill magnam",
+      "settlement_value": "198.76",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-22",
+      "item_title": "Water bill iure",
+      "settlement_value": "4842.98",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-23",
+      "item_title": "Internet recharge laudantium",
+      "settlement_value": "3000.83",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-23",
+      "item_title": "Restaurant bill atque",
+      "settlement_value": "410.56",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-23",
+      "item_title": "Zomato payment exercitationem",
+      "settlement_value": "733.36",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-23",
+      "item_title": "Prime renewal repellat",
+      "settlement_value": "1448.09",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-23",
+      "item_title": "Pharmacy bill ad",
+      "settlement_value": "1650.78",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-23",
+      "item_title": "Amazon shopping ex",
+      "settlement_value": "2735.90",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-23",
+      "item_title": "Electricity bill nesciunt",
+      "settlement_value": "4376.04",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-23",
+      "item_title": "Service charge quibusdam",
+      "settlement_value": "590.37",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-24",
+      "item_title": "Flipkart order doloremque",
+      "settlement_value": "1099.07",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-25",
+      "item_title": "ATM fee hic",
+      "settlement_value": "1323.71",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-25",
+      "item_title": "Retail store purchase et",
+      "settlement_value": "2095.36",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-25",
+      "item_title": "Monthly house rent quisquam",
+      "settlement_value": "15742.42",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-25",
+      "item_title": "Electricity bill minima",
+      "settlement_value": "4587.47",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-25",
+      "item_title": "Health test quasi",
+      "settlement_value": "1281.01",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-27",
+      "item_title": "Apartment lease transfer nesciunt",
+      "settlement_value": "12625.70",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-27",
+      "item_title": "Pharmacy bill sequi",
+      "settlement_value": "2372.25",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-27",
+      "item_title": "Monthly house rent quam",
+      "settlement_value": "20455.23",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-27",
+      "item_title": "Electricity bill officia",
+      "settlement_value": "874.02",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-27",
+      "item_title": "Misc expense tempore",
+      "settlement_value": "132.63",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-28",
+      "item_title": "ATM fee ipsum",
+      "settlement_value": "2097.68",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-02-28",
+      "item_title": "Monthly house rent a",
+      "settlement_value": "17966.75",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-01",
+      "item_title": "HDFC EMI payment ipsa",
+      "settlement_value": "12350.54",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-01",
+      "item_title": "Zomato payment sint",
+      "settlement_value": "696.02",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-01",
+      "item_title": "Metro pass quaerat",
+      "settlement_value": "896.93",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-01",
+      "item_title": "Swiggy order sint",
+      "settlement_value": "1377.59",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-02",
+      "item_title": "Grocery purchase dolorum",
+      "settlement_value": "399.06",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-02",
+      "item_title": "Uber ride enim",
+      "settlement_value": "451.56",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-03",
+      "item_title": "Monthly salary",
+      "settlement_value": "105958.94",
+      "settlement_currency": "INR",
+      "flow_type": "credit"
+    },
+    {
+      "event_time": "2026-03-03",
+      "item_title": "Service charge aliquid",
+      "settlement_value": "1152.76",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-03",
+      "item_title": "Pharmacy bill nisi",
+      "settlement_value": "532.48",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-04",
+      "item_title": "Amazon shopping cum",
+      "settlement_value": "825.76",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-04",
+      "item_title": "Apartment lease transfer quae",
+      "settlement_value": "24857.31",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-05",
+      "item_title": "Fuel refill voluptate",
+      "settlement_value": "1848.42",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-06",
+      "item_title": "Pharmacy bill optio",
+      "settlement_value": "829.36",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-06",
+      "item_title": "Metro pass provident",
+      "settlement_value": "696.75",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-06",
+      "item_title": "Prime renewal sit",
+      "settlement_value": "801.43",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-06",
+      "item_title": "HDFC EMI payment sit",
+      "settlement_value": "3769.99",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-06",
+      "item_title": "Loan repayment quos",
+      "settlement_value": "6185.37",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-06",
+      "item_title": "Flipkart order quam",
+      "settlement_value": "2942.42",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-06",
+      "item_title": "Grocery purchase maxime",
+      "settlement_value": "1042.07",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-07",
+      "item_title": "Clinic consultation fuga",
+      "settlement_value": "2638.35",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-08",
+      "item_title": "Health test enim",
+      "settlement_value": "2814.92",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-09",
+      "item_title": "Apartment lease transfer laboriosam",
+      "settlement_value": "16897.08",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-09",
+      "item_title": "Health test ea",
+      "settlement_value": "1756.12",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-09",
+      "item_title": "Retail store purchase reprehenderit",
+      "settlement_value": "2107.77",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-09",
+      "item_title": "Prime renewal iusto",
+      "settlement_value": "1670.27",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-10",
+      "item_title": "Clinic consultation labore",
+      "settlement_value": "1106.17",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-10",
+      "item_title": "Swiggy order soluta",
+      "settlement_value": "1347.06",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-10",
+      "item_title": "ATM fee tempora",
+      "settlement_value": "2100.45",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-10",
+      "item_title": "Swiggy order quaerat",
+      "settlement_value": "606.89",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-11",
+      "item_title": "Prime renewal facere",
+      "settlement_value": "1808.63",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-11",
+      "item_title": "Pharmacy bill ducimus",
+      "settlement_value": "3094.20",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-11",
+      "item_title": "Misc expense corrupti",
+      "settlement_value": "1600.64",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-11",
+      "item_title": "Fuel refill sunt",
+      "settlement_value": "933.75",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-12",
+      "item_title": "Loan repayment perspiciatis",
+      "settlement_value": "3301.68",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-12",
+      "item_title": "Retail store purchase labore",
+      "settlement_value": "1690.44",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-14",
+      "item_title": "Zomato payment laudantium",
+      "settlement_value": "1233.89",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-15",
+      "item_title": "Fuel refill molestiae",
+      "settlement_value": "2076.51",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-15",
+      "item_title": "Misc expense asperiores",
+      "settlement_value": "1052.25",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-16",
+      "item_title": "Retail store purchase ducimus",
+      "settlement_value": "3135.99",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-16",
+      "item_title": "Clinic consultation voluptatum",
+      "settlement_value": "2913.51",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-17",
+      "item_title": "Restaurant bill aliquam",
+      "settlement_value": "1484.48",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-17",
+      "item_title": "Apartment lease transfer quod",
+      "settlement_value": "20548.05",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-17",
+      "item_title": "ATM fee doloribus",
+      "settlement_value": "1155.92",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-17",
+      "item_title": "Health test veritatis",
+      "settlement_value": "873.66",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-17",
+      "item_title": "Monthly house rent accusamus",
+      "settlement_value": "8109.67",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-17",
+      "item_title": "Retail store purchase natus",
+      "settlement_value": "499.31",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-18",
+      "item_title": "Spotify subscription libero",
+      "settlement_value": "1120.94",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-18",
+      "item_title": "Swiggy order quibusdam",
+      "settlement_value": "271.35",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-18",
+      "item_title": "Apartment lease transfer aliquam",
+      "settlement_value": "9991.77",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-19",
+      "item_title": "Water bill iure",
+      "settlement_value": "3018.80",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-19",
+      "item_title": "Retail store purchase veniam",
+      "settlement_value": "2003.99",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-19",
+      "item_title": "Monthly house rent harum",
+      "settlement_value": "15847.62",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-19",
+      "item_title": "Uber ride perspiciatis",
+      "settlement_value": "1953.49",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-20",
+      "item_title": "HDFC EMI payment dolore",
+      "settlement_value": "9154.52",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-20",
+      "item_title": "Service charge facilis",
+      "settlement_value": "1580.36",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-20",
+      "item_title": "Apartment lease transfer dolorum",
+      "settlement_value": "14976.29",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-20",
+      "item_title": "Swiggy order est",
+      "settlement_value": "884.98",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-20",
+      "item_title": "Misc expense ducimus",
+      "settlement_value": "2147.24",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-21",
+      "item_title": "Internet recharge nam",
+      "settlement_value": "4923.18",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-21",
+      "item_title": "Fuel refill sed",
+      "settlement_value": "139.64",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-21",
+      "item_title": "Electricity bill exercitationem",
+      "settlement_value": "2785.16",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-23",
+      "item_title": "Clinic consultation repellendus",
+      "settlement_value": "1459.22",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-23",
+      "item_title": "ATM fee placeat",
+      "settlement_value": "2483.77",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-23",
+      "item_title": "Spotify subscription praesentium",
+      "settlement_value": "276.36",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-23",
+      "item_title": "Netflix monthly vero",
+      "settlement_value": "539.55",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-23",
+      "item_title": "Clinic consultation voluptatem",
+      "settlement_value": "1634.52",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-24",
+      "item_title": "Restaurant bill impedit",
+      "settlement_value": "1013.11",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-24",
+      "item_title": "Electricity bill quod",
+      "settlement_value": "952.32",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-25",
+      "item_title": "Pharmacy bill quas",
+      "settlement_value": "313.73",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-25",
+      "item_title": "Spotify subscription optio",
+      "settlement_value": "780.43",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-25",
+      "item_title": "Flipkart order accusantium",
+      "settlement_value": "2053.18",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-26",
+      "item_title": "Fuel refill ut",
+      "settlement_value": "82.05",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-26",
+      "item_title": "Grocery purchase perferendis",
+      "settlement_value": "1450.17",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-26",
+      "item_title": "Water bill eum",
+      "settlement_value": "3414.32",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-27",
+      "item_title": "Fuel refill nostrum",
+      "settlement_value": "1536.55",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-27",
+      "item_title": "Restaurant bill accusantium",
+      "settlement_value": "122.62",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-27",
+      "item_title": "Restaurant bill quas",
+      "settlement_value": "666.07",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-28",
+      "item_title": "Monthly house rent optio",
+      "settlement_value": "19336.37",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-28",
+      "item_title": "Health test iure",
+      "settlement_value": "2808.35",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-03-28",
+      "item_title": "Netflix monthly fugiat",
+      "settlement_value": "1148.92",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-01",
+      "item_title": "HDFC EMI payment ducimus",
+      "settlement_value": "8208.52",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-01",
+      "item_title": "Zomato payment recusandae",
+      "settlement_value": "1066.94",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-01",
+      "item_title": "Prime renewal tempora",
+      "settlement_value": "640.12",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-02",
+      "item_title": "HDFC EMI payment modi",
+      "settlement_value": "10341.46",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-02",
+      "item_title": "Uber ride necessitatibus",
+      "settlement_value": "507.90",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-02",
+      "item_title": "Spotify subscription adipisci",
+      "settlement_value": "567.08",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-02",
+      "item_title": "Pharmacy bill eveniet",
+      "settlement_value": "750.95",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-03",
+      "item_title": "Income transfer",
+      "settlement_value": "116603.16",
+      "settlement_currency": "INR",
+      "flow_type": "credit"
+    },
+    {
+      "event_time": "2026-04-04",
+      "item_title": "Loan repayment maxime",
+      "settlement_value": "8237.39",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-05",
+      "item_title": "Clinic consultation enim",
+      "settlement_value": "387.49",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-05",
+      "item_title": "Grocery purchase numquam",
+      "settlement_value": "1116.43",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-05",
+      "item_title": "Internet recharge unde",
+      "settlement_value": "2384.67",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-05",
+      "item_title": "HDFC EMI payment voluptatum",
+      "settlement_value": "6400.74",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-06",
+      "item_title": "Water bill suscipit",
+      "settlement_value": "1088.76",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-07",
+      "item_title": "HDFC EMI payment officiis",
+      "settlement_value": "9865.96",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-07",
+      "item_title": "Clinic consultation maiores",
+      "settlement_value": "1840.71",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-07",
+      "item_title": "Metro pass eligendi",
+      "settlement_value": "1987.66",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-08",
+      "item_title": "Performance bonus",
+      "settlement_value": "8045.44",
+      "settlement_currency": "INR",
+      "flow_type": "credit"
+    },
+    {
+      "event_time": "2026-04-08",
+      "item_title": "Fuel refill earum",
+      "settlement_value": "2102.38",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-08",
+      "item_title": "Spotify subscription nesciunt",
+      "settlement_value": "1639.85",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-09",
+      "item_title": "Pharmacy bill ipsam",
+      "settlement_value": "1993.39",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-09",
+      "item_title": "Misc expense repellat",
+      "settlement_value": "1139.68",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-09",
+      "item_title": "Spotify subscription porro",
+      "settlement_value": "425.75",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-10",
+      "item_title": "Grocery purchase iusto",
+      "settlement_value": "867.87",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-10",
+      "item_title": "Amazon shopping sint",
+      "settlement_value": "2550.32",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-10",
+      "item_title": "Grocery purchase earum",
+      "settlement_value": "559.90",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-11",
+      "item_title": "Netflix monthly nam",
+      "settlement_value": "841.63",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-11",
+      "item_title": "Swiggy order consequuntur",
+      "settlement_value": "1083.31",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-11",
+      "item_title": "Health test architecto",
+      "settlement_value": "1539.27",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-11",
+      "item_title": "Metro pass odio",
+      "settlement_value": "190.99",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-12",
+      "item_title": "Metro pass ab",
+      "settlement_value": "531.85",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-12",
+      "item_title": "Uber ride soluta",
+      "settlement_value": "232.94",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-12",
+      "item_title": "Monthly house rent velit",
+      "settlement_value": "14670.98",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-12",
+      "item_title": "Water bill in",
+      "settlement_value": "4962.20",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-12",
+      "item_title": "Service charge commodi",
+      "settlement_value": "1651.05",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-13",
+      "item_title": "Monthly house rent nemo",
+      "settlement_value": "15270.30",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-13",
+      "item_title": "Amazon shopping quidem",
+      "settlement_value": "648.08",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-13",
+      "item_title": "Pharmacy bill cumque",
+      "settlement_value": "447.53",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-14",
+      "item_title": "Misc expense delectus",
+      "settlement_value": "2324.55",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-14",
+      "item_title": "Clinic consultation esse",
+      "settlement_value": "3422.30",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-14",
+      "item_title": "Swiggy order porro",
+      "settlement_value": "971.38",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-14",
+      "item_title": "Zomato payment ab",
+      "settlement_value": "1053.56",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-14",
+      "item_title": "Internet recharge facilis",
+      "settlement_value": "3969.28",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-15",
+      "item_title": "Loan repayment earum",
+      "settlement_value": "6197.40",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-15",
+      "item_title": "Clinic consultation ad",
+      "settlement_value": "2285.07",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-15",
+      "item_title": "Grocery purchase sunt",
+      "settlement_value": "124.82",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-16",
+      "item_title": "Health test corporis",
+      "settlement_value": "244.75",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-16",
+      "item_title": "Loan repayment accusamus",
+      "settlement_value": "10692.30",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-17",
+      "item_title": "Loan repayment accusamus",
+      "settlement_value": "9845.05",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-17",
+      "item_title": "Swiggy order facilis",
+      "settlement_value": "359.42",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-17",
+      "item_title": "Apartment lease transfer quasi",
+      "settlement_value": "17969.05",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-18",
+      "item_title": "Fuel refill impedit",
+      "settlement_value": "1651.01",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-18",
+      "item_title": "Zomato payment deserunt",
+      "settlement_value": "1060.27",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-18",
+      "item_title": "Retail store purchase enim",
+      "settlement_value": "947.65",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-18",
+      "item_title": "Fuel refill necessitatibus",
+      "settlement_value": "1360.82",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-18",
+      "item_title": "Prime renewal et",
+      "settlement_value": "1779.21",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-19",
+      "item_title": "HDFC EMI payment minus",
+      "settlement_value": "11308.89",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-19",
+      "item_title": "Metro pass illo",
+      "settlement_value": "2014.64",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-19",
+      "item_title": "Pharmacy bill ex",
+      "settlement_value": "702.84",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-20",
+      "item_title": "Uber ride recusandae",
+      "settlement_value": "1368.19",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-20",
+      "item_title": "Flipkart order similique",
+      "settlement_value": "3638.25",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-20",
+      "item_title": "Flipkart order odio",
+      "settlement_value": "2874.31",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-20",
+      "item_title": "Service charge vero",
+      "settlement_value": "127.71",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-20",
+      "item_title": "Retail store purchase eveniet",
+      "settlement_value": "2269.74",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-21",
+      "item_title": "Health test aspernatur",
+      "settlement_value": "1303.69",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-21",
+      "item_title": "Flipkart order consectetur",
+      "settlement_value": "2704.50",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-22",
+      "item_title": "Pharmacy bill eius",
+      "settlement_value": "2972.91",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-22",
+      "item_title": "Monthly house rent et",
+      "settlement_value": "15719.84",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-22",
+      "item_title": "Monthly house rent harum",
+      "settlement_value": "12328.90",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-24",
+      "item_title": "Swiggy order ea",
+      "settlement_value": "533.63",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-25",
+      "item_title": "Netflix monthly pariatur",
+      "settlement_value": "796.65",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-25",
+      "item_title": "Uber ride facere",
+      "settlement_value": "956.75",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-26",
+      "item_title": "Swiggy order quod",
+      "settlement_value": "1212.22",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-27",
+      "item_title": "Pharmacy bill adipisci",
+      "settlement_value": "230.38",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-27",
+      "item_title": "Prime renewal dignissimos",
+      "settlement_value": "1273.48",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-27",
+      "item_title": "Pharmacy bill laudantium",
+      "settlement_value": "569.78",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-27",
+      "item_title": "Fuel refill autem",
+      "settlement_value": "1850.86",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-27",
+      "item_title": "Pharmacy bill temporibus",
+      "settlement_value": "2503.65",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-28",
+      "item_title": "Clinic consultation cumque",
+      "settlement_value": "1386.53",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-28",
+      "item_title": "Flipkart order odio",
+      "settlement_value": "3072.16",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    },
+    {
+      "event_time": "2026-04-28",
+      "item_title": "Internet recharge blanditiis",
+      "settlement_value": "3049.99",
+      "settlement_currency": "INR",
+      "flow_type": "debit"
+    }
+  ]
+}

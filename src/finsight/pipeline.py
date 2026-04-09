@@ -6,11 +6,12 @@ from datetime import UTC, datetime
 from pathlib import Path
 from typing import Callable, Iterable
 
-from finsight.agents import cleaning, eda, forecasting, ingestion, insights, risk
+from finsight.agents import cleaning, eda, financial_intelligence, forecasting, ingestion, insights, risk
 from finsight.config import (
     CLEAN_DATA_FILE,
     CATEGORIES_FILE,
     EDA_SUMMARY_FILE,
+    FINANCIAL_INTELLIGENCE_FILE,
     FORECAST_FILE,
     INSIGHTS_FILE,
     PIPELINE_LOG_FILE,
@@ -70,6 +71,7 @@ def _run_with_retry(
 
 def run_pipeline(
     input_files: Iterable[str | Path] | None = None,
+    investment_file: str | Path | None = None,
     retries: int = 2,
     callback: StatusCallback | None = None,
 ) -> dict[str, str]:
@@ -119,6 +121,16 @@ def run_pipeline(
                 report_output_path=REPORT_FILE,
             ),
         ),
+        (
+            "Agent 7 - Financial Intelligence",
+            lambda: financial_intelligence.run(
+                clean_data_path=CLEAN_DATA_FILE,
+                risk_score_path=RISK_SCORE_FILE,
+                forecast_path=FORECAST_FILE,
+                investment_file_path=Path(investment_file) if investment_file else None,
+                output_path=FINANCIAL_INTELLIGENCE_FILE,
+            ),
+        ),
     ]
 
     total_steps = len(steps)
@@ -133,6 +145,7 @@ def run_pipeline(
         "risk_score": str(RISK_SCORE_FILE),
         "forecast": str(FORECAST_FILE),
         "insights": str(INSIGHTS_FILE),
+        "financial_intelligence": str(FINANCIAL_INTELLIGENCE_FILE),
         "report": str(REPORT_FILE),
     }
 
@@ -140,10 +153,11 @@ def run_pipeline(
 def main() -> None:
     parser = argparse.ArgumentParser(description="Run FinSight Autopilot pipeline.")
     parser.add_argument("--inputs", nargs="*", help="Input CSV/JSON/PDF files")
+    parser.add_argument("--investment-file", type=str, default=None, help="Optional investment details file")
     parser.add_argument("--retries", type=int, default=2, help="Retry count per agent")
     args = parser.parse_args()
 
-    outputs = run_pipeline(input_files=args.inputs, retries=args.retries)
+    outputs = run_pipeline(input_files=args.inputs, investment_file=args.investment_file, retries=args.retries)
     print(json.dumps(outputs, indent=2))
 
 

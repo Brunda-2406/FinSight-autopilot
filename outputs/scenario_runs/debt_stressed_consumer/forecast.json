@@ -1,0 +1,45 @@
+{
+  "next_month": {
+    "EMI": 29525.66,
+    "Food": 1287.65,
+    "Healthcare": 1548.68,
+    "Other": 71.66,
+    "Rent": 43491.66,
+    "Shopping": 1934.89,
+    "Subscriptions": 0.0,
+    "Transport": 1248.38,
+    "Utilities": 4067.48
+  },
+  "total_predicted": 83176.06,
+  "warnings": [
+    {
+      "category": "Healthcare",
+      "current": 1247.83,
+      "predicted": 1548.68,
+      "pct_increase": 24.11
+    },
+    {
+      "category": "Shopping",
+      "current": 968.6,
+      "predicted": 1934.89,
+      "pct_increase": 99.76
+    },
+    {
+      "category": "Transport",
+      "current": 717.68,
+      "predicted": 1248.38,
+      "pct_increase": 73.95
+    }
+  ],
+  "model_backend": {
+    "EMI": "moving_average_3m",
+    "Food": "moving_average_3m",
+    "Healthcare": "moving_average_3m",
+    "Other": "moving_average_3m",
+    "Rent": "moving_average_3m",
+    "Shopping": "moving_average_3m",
+    "Subscriptions": "moving_average_3m",
+    "Transport": "moving_average_3m",
+    "Utilities": "moving_average_3m"
+  }
+}

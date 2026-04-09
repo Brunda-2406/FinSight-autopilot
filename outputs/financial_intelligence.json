@@ -1,0 +1,22 @@
+{
+  "credit_score": {
+    "score": 583,
+    "category": "Fair",
+    "reasons": [
+      "Savings rate is low, reducing repayment buffer capacity.",
+      "Spending volatility is elevated and weakens score confidence."
+    ]
+  },
+  "investment_analysis": {
+    "status": "Good",
+    "summary": "Investment quality is good based on 8 active asset buckets, average return 6.4%, and risk alignment to your medium-risk profile.",
+    "issues": [
+      "Investment allocation is high relative to income and may strain liquidity."
+    ]
+  },
+  "recommendations": [
+    "Continue the current plan and rebalance quarterly to keep allocation aligned to targets.",
+    "Optimize by adding one uncorrelated asset class to strengthen diversification further.",
+    "Maintain an emergency fund allocation before scaling investment risk."
+  ]
+}

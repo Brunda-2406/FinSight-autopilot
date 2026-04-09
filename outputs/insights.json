@@ -1,22 +1,22 @@
 {
   "summary_paragraphs": [
-    "The overall financial health is at moderate risk, with a debt ratio of 0.0 and a savings rate of -3249.5547. This indicates that the individual is overspending and not saving enough.",
-    "The volatility in spending is high, with a standard deviation of 278916.8359. This suggests that the individual's spending habits are unpredictable and may lead to financial instability.",
-    "The forecast for the next month indicates a 47.04% increase in spending, which may lead to further financial strain."
+    "Your financial risk score is 52 (Moderate Risk). Debt-to-income ratio is 0.27, and savings rate is -0.25.",
+    "EDA indicates that the largest spending concentration is in Rent, EMI, Shopping. This suggests a clear opportunity to control recurring discretionary outflow.",
+    "Forecasted next-month spend is 32274.32. The biggest near-term overspend risk appears in EMI."
   ],
   "recommendations": [
     {
-      "recommendation": "Reduce Overspending",
-      "estimated_savings": 10000
+      "recommendation": "Set a category budget cap for Rent and enforce a weekly spend tracker.",
+      "estimated_savings": 1033.8
     },
     {
-      "recommendation": "Increase Savings Rate",
-      "estimated_savings": 5000
+      "recommendation": "Add an alert threshold for EMI because forecasted spend is rising sharply.",
+      "estimated_savings": 1044.02
     },
     {
-      "recommendation": "Implement a Budgeting System",
-      "estimated_savings": 8000
+      "recommendation": "Automate a fixed savings transfer immediately after income credit to improve savings rate.",
+      "estimated_savings": 1452.34
     }
   ],
-  "model": "llama-3.1-8b-instant"
+  "model": "fallback-rule-engine"
 }

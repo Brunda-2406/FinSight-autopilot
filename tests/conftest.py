@@ -101,3 +101,43 @@ def arbitrary_schema_csv(tmp_path: Path) -> Path:
     file_path = tmp_path / "arbitrary_schema.csv"
     df.to_csv(file_path, index=False)
     return file_path
+
+
+@pytest.fixture()
+def sample_investment_details_csv(tmp_path: Path) -> Path:
+    df = pd.DataFrame(
+        [
+            {
+                "asset_class": "Index Fund",
+                "principal_amount": 180000,
+                "current_value": 208500,
+                "annual_return_pct": 15.8,
+                "risk_band": "Medium",
+            },
+            {
+                "asset_class": "Fixed Deposit",
+                "principal_amount": 110000,
+                "current_value": 117700,
+                "annual_return_pct": 7.0,
+                "risk_band": "Low",
+            },
+            {
+                "asset_class": "Crypto",
+                "principal_amount": 30000,
+                "current_value": 24600,
+                "annual_return_pct": -18.0,
+                "risk_band": "High",
+            },
+            {
+                "asset_class": "Large Cap Stocks",
+                "principal_amount": 125000,
+                "current_value": 139500,
+                "annual_return_pct": 12.2,
+                "risk_band": "High",
+            },
+        ]
+    )
+
+    path = tmp_path / "sample_investment_details.csv"
+    df.to_csv(path, index=False)
+    return path

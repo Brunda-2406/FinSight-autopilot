@@ -4,6 +4,7 @@ import importlib
 import json
 import os
 import re
+import time
 from datetime import datetime
 from pathlib import Path
 from typing import Any
@@ -134,17 +135,21 @@ def _call_claude(
 
 def _fallback_insights(eda_summary: dict[str, Any], risk_score: dict[str, Any], forecast: dict[str, Any]) -> dict[str, Any]:
     top_categories = eda_summary.get("top_categories", [])
-    top_text = ", ".join(item.get("category", "Other") for item in top_categories[:3]) or "mixed categories"
+    top_names = [str(item.get("category", "Other")) for item in top_categories[:3]]
+    top_text = ", ".join(top_names) or "mixed categories"
     total_predicted = float(forecast.get("total_predicted", 0.0))
     warnings = forecast.get("warnings", [])
+    predicted_map = {str(key): float(value) for key, value in forecast.get("next_month", {}).items()}
 
     first_warning = warnings[0]["category"] if warnings else "high variance categories"
+    debt_ratio = float(risk_score.get("debt_ratio", 0.0) or 0.0)
+    savings_rate = float(risk_score.get("savings_rate", 0.0) or 0.0)
+    risk_label = str(risk_score.get("label", "Unknown"))
 
     summary = [
         (
             f"Your financial risk score is {risk_score.get('score', 0)} ({risk_score.get('label', 'Unknown')}). "
-            f"Debt-to-income ratio is {risk_score.get('debt_ratio', 0):.2f}, and savings rate is "
-            f"{risk_score.get('savings_rate', 0):.2f}."
+            f"Debt-to-income ratio is {debt_ratio:.2f}, and savings rate is {savings_rate:.2f}."
         ),
         (
             f"EDA indicates that the largest spending concentration is in {top_text}. "
@@ -157,20 +162,67 @@ def _fallback_insights(eda_summary: dict[str, Any], risk_score: dict[str, Any], 
     ]
 
     rec_base = max(total_predicted * 0.05, 100.0)
-    recommendations = [
-        {
-            "recommendation": "Cap discretionary food and shopping spends with a weekly limit.",
-            "estimated_savings": round(rec_base, 2),
-        },
-        {
-            "recommendation": "Review subscriptions and remove low-usage plans.",
-            "estimated_savings": round(rec_base * 0.6, 2),
-        },
-        {
-            "recommendation": "Auto-transfer savings on salary credit date before variable spending.",
-            "estimated_savings": round(rec_base * 0.8, 2),
-        },
-    ]
+    recommendations: list[dict[str, Any]] = []
+
+    def add_recommendation(text: str, amount: float) -> None:
+        if any(item["recommendation"] == text for item in recommendations):
+            return
+        recommendations.append(
+            {
+                "recommendation": text,
+                "estimated_savings": round(max(amount, 50.0), 2),
+            }
+        )
+
+    if top_names:
+        dominant = top_names[0]
+        dominant_predicted = predicted_map.get(dominant, total_predicted / 4 if total_predicted else rec_base)
+        add_recommendation(
+            f"Set a category budget cap for {dominant} and enforce a weekly spend tracker.",
+            dominant_predicted * 0.12,
+        )
+
+    if warnings:
+        warning_cat = str(warnings[0].get("category", "discretionary spend"))
+        warning_pred = float(warnings[0].get("predicted", rec_base))
+        add_recommendation(
+            f"Add an alert threshold for {warning_cat} because forecasted spend is rising sharply.",
+            warning_pred * 0.10,
+        )
+
+    if debt_ratio >= 0.35 or risk_label == "High Risk":
+        emi_pred = predicted_map.get("EMI", rec_base)
+        add_recommendation(
+            "Prioritize debt restructuring or prepayment to reduce EMI burden in upcoming months.",
+            emi_pred * 0.08,
+        )
+
+    if savings_rate < 0.2:
+        add_recommendation(
+            "Automate a fixed savings transfer immediately after income credit to improve savings rate.",
+            rec_base * 0.9,
+        )
+
+    if "Subscriptions" in predicted_map:
+        add_recommendation(
+            "Audit recurring subscriptions and remove low-value services.",
+            predicted_map["Subscriptions"] * 0.25,
+        )
+
+    if "Food" in predicted_map or "Shopping" in predicted_map:
+        lifestyle_base = predicted_map.get("Food", 0.0) + predicted_map.get("Shopping", 0.0)
+        add_recommendation(
+            "Shift discretionary purchases to planned weekly windows and compare alternatives before checkout.",
+            max(lifestyle_base * 0.10, rec_base * 0.5),
+        )
+
+    while len(recommendations) < 3:
+        add_recommendation(
+            "Review last month vs forecast weekly and cut the highest-variance category by 10%.",
+            rec_base * (0.5 + 0.1 * len(recommendations)),
+        )
+
+    recommendations = recommendations[:3]
 
     return {
         "summary_paragraphs": summary,
@@ -249,6 +301,13 @@ def _build_report(
     doc.build(story)
 
 
+def notify_dashboard_refresh(output_dir: Path) -> None:
+    """Touch a sentinel file so the dashboard watcher reloads API data."""
+    sentinel = output_dir / ".refresh_trigger"
+    sentinel.write_text(str(time.time()), encoding="utf-8")
+    print("[Agent 6] Dashboard refresh triggered.")
+
+
 def run(
     eda_summary_path: Path = EDA_SUMMARY_FILE,
     risk_score_path: Path = RISK_SCORE_FILE,
@@ -276,6 +335,7 @@ def run(
 
     write_json(insights_output_path, insights_payload)
     _build_report(report_output_path, eda_summary, risk_score, forecast, insights_payload)
+    notify_dashboard_refresh(insights_output_path.parent)
 
     return {
         "insights": str(insights_output_path),

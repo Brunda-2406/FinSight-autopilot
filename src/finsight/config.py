@@ -12,6 +12,7 @@ EDA_SUMMARY_FILE = OUTPUT_DIR / "eda_summary.json"
 RISK_SCORE_FILE = OUTPUT_DIR / "risk_score.json"
 FORECAST_FILE = OUTPUT_DIR / "forecast.json"
 INSIGHTS_FILE = OUTPUT_DIR / "insights.json"
+FINANCIAL_INTELLIGENCE_FILE = OUTPUT_DIR / "financial_intelligence.json"
 REPORT_FILE = OUTPUT_DIR / "report.pdf"
 PIPELINE_LOG_FILE = OUTPUT_DIR / "pipeline_state_log.jsonl"
 

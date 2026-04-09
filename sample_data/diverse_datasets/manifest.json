@@ -1,0 +1,98 @@
+[
+  {
+    "dataset": "balanced_household_canonical.csv",
+    "scenario": "balanced_household",
+    "schema": "canonical",
+    "path": "C:\\Users\\Brunda\\Projects\\finsight-autopilot\\sample_data\\diverse_datasets\\balanced_household_canonical.csv"
+  },
+  {
+    "dataset": "balanced_household_ledger.csv",
+    "scenario": "balanced_household",
+    "schema": "ledger",
+    "path": "C:\\Users\\Brunda\\Projects\\finsight-autopilot\\sample_data\\diverse_datasets\\balanced_household_ledger.csv"
+  },
+  {
+    "dataset": "balanced_household_consumer.json",
+    "scenario": "balanced_household",
+    "schema": "consumer_json",
+    "path": "C:\\Users\\Brunda\\Projects\\finsight-autopilot\\sample_data\\diverse_datasets\\balanced_household_consumer.json"
+  },
+  {
+    "dataset": "balanced_household_corp_ops.xlsx",
+    "scenario": "balanced_household",
+    "schema": "corporate_ops",
+    "path": "C:\\Users\\Brunda\\Projects\\finsight-autopilot\\sample_data\\diverse_datasets\\balanced_household_corp_ops.xlsx"
+  },
+  {
+    "dataset": "debt_stressed_canonical.csv",
+    "scenario": "debt_stressed",
+    "schema": "canonical",
+    "path": "C:\\Users\\Brunda\\Projects\\finsight-autopilot\\sample_data\\diverse_datasets\\debt_stressed_canonical.csv"
+  },
+  {
+    "dataset": "debt_stressed_ledger.csv",
+    "scenario": "debt_stressed",
+    "schema": "ledger",
+    "path": "C:\\Users\\Brunda\\Projects\\finsight-autopilot\\sample_data\\diverse_datasets\\debt_stressed_ledger.csv"
+  },
+  {
+    "dataset": "debt_stressed_consumer.json",
+    "scenario": "debt_stressed",
+    "schema": "consumer_json",
+    "path": "C:\\Users\\Brunda\\Projects\\finsight-autopilot\\sample_data\\diverse_datasets\\debt_stressed_consumer.json"
+  },
+  {
+    "dataset": "debt_stressed_corp_ops.xlsx",
+    "scenario": "debt_stressed",
+    "schema": "corporate_ops",
+    "path": "C:\\Users\\Brunda\\Projects\\finsight-autopilot\\sample_data\\diverse_datasets\\debt_stressed_corp_ops.xlsx"
+  },
+  {
+    "dataset": "subscription_heavy_canonical.csv",
+    "scenario": "subscription_heavy",
+    "schema": "canonical",
+    "path": "C:\\Users\\Brunda\\Projects\\finsight-autopilot\\sample_data\\diverse_datasets\\subscription_heavy_canonical.csv"
+  },
+  {
+    "dataset": "subscription_heavy_ledger.csv",
+    "scenario": "subscription_heavy",
+    "schema": "ledger",
+    "path": "C:\\Users\\Brunda\\Projects\\finsight-autopilot\\sample_data\\diverse_datasets\\subscription_heavy_ledger.csv"
+  },
+  {
+    "dataset": "subscription_heavy_consumer.json",
+    "scenario": "subscription_heavy",
+    "schema": "consumer_json",
+    "path": "C:\\Users\\Brunda\\Projects\\finsight-autopilot\\sample_data\\diverse_datasets\\subscription_heavy_consumer.json"
+  },
+  {
+    "dataset": "subscription_heavy_corp_ops.xlsx",
+    "scenario": "subscription_heavy",
+    "schema": "corporate_ops",
+    "path": "C:\\Users\\Brunda\\Projects\\finsight-autopilot\\sample_data\\diverse_datasets\\subscription_heavy_corp_ops.xlsx"
+  },
+  {
+    "dataset": "high_income_growth_canonical.csv",
+    "scenario": "high_income_growth",
+    "schema": "canonical",
+    "path": "C:\\Users\\Brunda\\Projects\\finsight-autopilot\\sample_data\\diverse_datasets\\high_income_growth_canonical.csv"
+  },
+  {
+    "dataset": "high_income_growth_ledger.csv",
+    "scenario": "high_income_growth",
+    "schema": "ledger",
+    "path": "C:\\Users\\Brunda\\Projects\\finsight-autopilot\\sample_data\\diverse_datasets\\high_income_growth_ledger.csv"
+  },
+  {
+    "dataset": "high_income_growth_consumer.json",
+    "scenario": "high_income_growth",
+    "schema": "consumer_json",
+    "path": "C:\\Users\\Brunda\\Projects\\finsight-autopilot\\sample_data\\diverse_datasets\\high_income_growth_consumer.json"
+  },
+  {
+    "dataset": "high_income_growth_corp_ops.xlsx",
+    "scenario": "high_income_growth",
+    "schema": "corporate_ops",
+    "path": "C:\\Users\\Brunda\\Projects\\finsight-autopilot\\sample_data\\diverse_datasets\\high_income_growth_corp_ops.xlsx"
+  }
+]

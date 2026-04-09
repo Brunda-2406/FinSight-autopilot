@@ -1,0 +1,22 @@
+{
+  "credit_score": {
+    "score": 584,
+    "category": "Fair",
+    "reasons": [
+      "Savings rate is low, reducing repayment buffer capacity.",
+      "Spending volatility is elevated and weakens score confidence."
+    ]
+  },
+  "investment_analysis": {
+    "status": "Good",
+    "summary": "Investment mix is good with dominant exposure in FD. Diversification count is 2 and risk alignment to profile is medium.",
+    "issues": [
+      "Investment performance tracking can be improved with explicit return tagging."
+    ]
+  },
+  "recommendations": [
+    "Continue current investment approach but rebalance quarterly to preserve risk alignment.",
+    "Increase diversification by adding one complementary asset class to reduce concentration risk.",
+    "Maintain an emergency fund allocation before increasing high-risk investment exposure."
+  ]
+}

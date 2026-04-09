@@ -1,0 +1,57 @@
+{
+  "next_month": {
+    "EMI": 162224.46,
+    "Food": 8320.77,
+    "Healthcare": 17534.59,
+    "Other": 4246.29,
+    "Rent": 156469.79,
+    "Shopping": 28163.84,
+    "Subscriptions": 2968.77,
+    "Transport": 9774.13,
+    "Utilities": 25153.17
+  },
+  "total_predicted": 414855.81,
+  "warnings": [
+    {
+      "category": "Food",
+      "current": 5765.72,
+      "predicted": 8320.77,
+      "pct_increase": 44.31
+    },
+    {
+      "category": "Other",
+      "current": 2602.28,
+      "predicted": 4246.29,
+      "pct_increase": 63.18
+    },
+    {
+      "category": "Subscriptions",
+      "current": 731.88,
+      "predicted": 2968.77,
+      "pct_increase": 305.64
+    },
+    {
+      "category": "Transport",
+      "current": 6870.51,
+      "predicted": 9774.13,
+      "pct_increase": 42.26
+    },
+    {
+      "category": "Utilities",
+      "current": 14569.78,
+      "predicted": 25153.17,
+      "pct_increase": 72.64
+    }
+  ],
+  "model_backend": {
+    "EMI": "moving_average_3m",
+    "Food": "moving_average_3m",
+    "Healthcare": "moving_average_3m",
+    "Other": "moving_average_3m",
+    "Rent": "moving_average_3m",
+    "Shopping": "moving_average_3m",
+    "Subscriptions": "moving_average_3m",
+    "Transport": "moving_average_3m",
+    "Utilities": "moving_average_3m"
+  }
+}

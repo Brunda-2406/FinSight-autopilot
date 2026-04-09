@@ -1,0 +1,14 @@
+{
+  "score": 42,
+  "label": "Moderate Risk",
+  "debt_ratio": 0.1197,
+  "savings_rate": 0.2392,
+  "volatility": 21143.3705,
+  "overspend_count": 3,
+  "subscores": {
+    "debt_to_income": 0.1197,
+    "savings": 0.7608,
+    "volatility": 0.5119,
+    "overspend": 0.3333
+  }
+}

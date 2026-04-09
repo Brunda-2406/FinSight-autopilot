@@ -1,0 +1,9 @@
+asset_class,principal_amount,current_value,annual_return_pct,risk_band,investment_notes
+Index Fund,180000,208500,15.8,Medium,Nifty 50 ETF long-term SIP
+Debt Mutual Fund,90000,96200,6.9,Low,Short duration debt fund
+Gold ETF,65000,72150,11.0,Medium,Inflation hedge allocation
+Large Cap Stocks,125000,139500,12.2,High,Blue-chip direct equity basket
+Fixed Deposit,110000,117700,7.0,Low,12-month bank FD
+Crypto,30000,24600,-18.0,High,Satellite position high volatility
+PPF,70000,74800,6.9,Low,Long-term retirement bucket
+International ETF,55000,60100,9.3,Medium,Geographic diversification exposure

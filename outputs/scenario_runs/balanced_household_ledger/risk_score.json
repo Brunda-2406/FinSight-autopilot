@@ -1,0 +1,14 @@
+{
+  "score": 62,
+  "label": "High Risk",
+  "debt_ratio": 1.0,
+  "savings_rate": 0.0,
+  "volatility": 26486.3784,
+  "overspend_count": 2,
+  "subscores": {
+    "debt_to_income": 1.0,
+    "savings": 1.0,
+    "volatility": 0.0938,
+    "overspend": 0.2222
+  }
+}

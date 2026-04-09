@@ -1,0 +1,10 @@
+{
+  "next_month": {
+    "Other": 24150.0
+  },
+  "total_predicted": 24150.0,
+  "warnings": [],
+  "model_backend": {
+    "Other": "moving_average_3m"
+  }
+}

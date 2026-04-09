@@ -1,0 +1,22 @@
+{
+  "summary_paragraphs": [
+    "Your financial risk score is 41 (Moderate Risk). Debt-to-income ratio is 0.12, and savings rate is 0.25.",
+    "EDA indicates that the largest spending concentration is in Rent, EMI, Shopping. This suggests a clear opportunity to control recurring discretionary outflow.",
+    "Forecasted next-month spend is 39464.26. The biggest near-term overspend risk appears in Food."
+  ],
+  "recommendations": [
+    {
+      "recommendation": "Set a category budget cap for Rent and enforce a weekly spend tracker.",
+      "estimated_savings": 1226.71
+    },
+    {
+      "recommendation": "Add an alert threshold for Food because forecasted spend is rising sharply.",
+      "estimated_savings": 135.07
+    },
+    {
+      "recommendation": "Audit recurring subscriptions and remove low-value services.",
+      "estimated_savings": 332.38
+    }
+  ],
+  "model": "fallback-rule-engine"
+}
